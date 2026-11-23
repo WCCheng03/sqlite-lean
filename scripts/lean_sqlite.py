@@ -1,0 +1,176 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import sqlite3
+from contextlib import closing
+from dataclasses import dataclass
+from pathlib import Path
+
+
+EXPECTED_USER_VERSION: int = 17
+EXPECTED_TABLES: tuple[str, str] = ("learning_packs", "source_words")
+REQUIRED_COLUMNS: dict[str, set[str]] = {
+    "learning_packs": {
+        "id",
+        "version",
+        "title",
+        "description",
+        "language_code",
+        "language_name",
+        "language_native_name",
+        "source_kind",
+        "source_file_name",
+        "source_sha256",
+        "source_page_count",
+    },
+    "source_words": {
+        "pack_id",
+        "id",
+        "sort_index",
+        "headword",
+        "reading",
+        "part_of_speech",
+        "sense_key",
+        "definitions_json",
+        "examples_json",
+        "forms_json",
+        "questions_json",
+    },
+}
+
+
+@dataclass(frozen=True)
+class LeanPackInfo:
+    file_name: str
+    title: str
+    description: str
+    language_code: str
+    source_kind: str
+    source_file_name: str
+    source_sha256: str
+    word_count: int
+    question_count: int
+    size_bytes: int
+    sha256: str
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with Path(path).open("rb") as source:
+        for chunk in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def verify_lean_database(path: Path) -> LeanPackInfo:
+    database_path = Path(path)
+    uri = f"{database_path.resolve().as_uri()}?mode=ro"
+
+    try:
+        with closing(sqlite3.connect(uri, uri=True)) as connection:
+            integrity_rows = connection.execute("PRAGMA integrity_check").fetchall()
+            if integrity_rows != [("ok",)]:
+                details = "; ".join(str(row[0]) for row in integrity_rows)
+                raise ValueError(f"database integrity check failed: {details}")
+
+            user_version = connection.execute("PRAGMA user_version").fetchone()[0]
+            if user_version != EXPECTED_USER_VERSION:
+                raise ValueError(
+                    "unsupported user_version: "
+                    f"expected {EXPECTED_USER_VERSION}, got {user_version}"
+                )
+
+            actual_tables = {
+                row[0]
+                for row in connection.execute(
+                    """
+                    SELECT name
+                    FROM sqlite_master
+                    WHERE type = 'table'
+                      AND name NOT LIKE 'sqlite_%'
+                    """
+                )
+            }
+            expected_tables = set(EXPECTED_TABLES)
+            if actual_tables != expected_tables:
+                missing = sorted(expected_tables - actual_tables)
+                extra = sorted(actual_tables - expected_tables)
+                raise ValueError(
+                    f"unexpected user tables: missing {missing}, extra {extra}"
+                )
+
+            for table_name in EXPECTED_TABLES:
+                actual_columns = {
+                    row[1]
+                    for row in connection.execute(
+                        f'PRAGMA table_info("{table_name}")'
+                    )
+                }
+                missing_columns = sorted(
+                    REQUIRED_COLUMNS[table_name] - actual_columns
+                )
+                if missing_columns:
+                    raise ValueError(
+                        f"missing required columns for {table_name}: {missing_columns}"
+                    )
+
+            pack_rows = connection.execute(
+                """
+                SELECT
+                    title,
+                    description,
+                    language_code,
+                    source_kind,
+                    source_file_name,
+                    source_sha256
+                FROM learning_packs
+                """
+            ).fetchmany(2)
+            if len(pack_rows) != 1:
+                raise ValueError("learning_packs must contain exactly one row")
+            pack_row = pack_rows[0]
+
+            (
+                title,
+                description,
+                language_code,
+                source_kind,
+                source_file_name,
+                source_sha256,
+            ) = pack_row
+
+            word_count = connection.execute(
+                "SELECT COUNT(*) FROM source_words"
+            ).fetchone()[0]
+            question_count = 0
+            for word_id, questions_json in connection.execute(
+                "SELECT id, questions_json FROM source_words"
+            ):
+                message = (
+                    f"invalid questions_json for source_words.id={word_id}: "
+                    "expected a JSON array"
+                )
+                try:
+                    questions = json.loads(questions_json)
+                except (TypeError, json.JSONDecodeError):
+                    raise ValueError(message) from None
+                if not isinstance(questions, list):
+                    raise ValueError(message)
+                question_count += len(questions)
+    except sqlite3.DatabaseError as error:
+        raise ValueError(f"invalid SQLite database: {error}") from error
+
+    return LeanPackInfo(
+        file_name=database_path.name,
+        title=title,
+        description=description,
+        language_code=language_code,
+        source_kind=source_kind,
+        source_file_name=source_file_name,
+        source_sha256=source_sha256,
+        word_count=word_count,
+        question_count=question_count,
+        size_bytes=database_path.stat().st_size,
+        sha256=sha256_file(database_path),
+    )
