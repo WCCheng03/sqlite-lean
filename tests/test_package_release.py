@@ -49,7 +49,7 @@ class PackageReleaseTests(unittest.TestCase):
             self.assertEqual(manifest["release_version"], "1.0.0")
             self.assertEqual(manifest["packs"], [entry])
 
-    def test_build_archives_excludes_non_cleared_pack(self) -> None:
+    def test_build_archives_fails_for_pending_pack(self) -> None:
         self._write_data_file("cleared.db", b"cleared database")
         self._write_data_file("pending.db", b"pending database")
         cleared_entry = self._catalog_entry("cleared.db", "other")
@@ -59,17 +59,18 @@ class PackageReleaseTests(unittest.TestCase):
         }
         self._write_catalog([cleared_entry, pending_entry])
 
-        build_archives(self.data_dir, self.catalog_path, self.dist_dir)
+        with self.assertRaisesRegex(ValueError, r"pending entry with rights_status"):
+            build_archives(self.data_dir, self.catalog_path, self.dist_dir)
 
-        archives = sorted(self.dist_dir.glob("*.zip"))
-        self.assertEqual(
-            [path.name for path in archives],
-            ["sqlite-lean-1.0.0-other.zip"],
-        )
-        with zipfile.ZipFile(archives[0]) as archive:
-            names = archive.namelist()
-        self.assertIn("cleared.db", names)
-        self.assertNotIn("pending.db", names)
+        self.assertFalse(self.dist_dir.exists())
+
+    def test_build_archives_rejects_non_plain_basename_file(self) -> None:
+        self._write_data_file("alpha.db", b"alpha database")
+        entry = self._catalog_entry("alpha.db", "other")
+        self._write_catalog([{**entry, "file": "../alpha.db"}])
+
+        with self.assertRaisesRegex(ValueError, r"plain basename"):
+            build_archives(self.data_dir, self.catalog_path, self.dist_dir)
 
     def test_write_sha256sums_matches_files(self) -> None:
         first_path = self.temp_path / "first.bin"

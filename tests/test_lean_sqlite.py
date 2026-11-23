@@ -4,7 +4,9 @@ import json
 import sqlite3
 import tempfile
 import unittest
+import scripts.lean_sqlite as lean_sqlite
 from pathlib import Path
+from unittest import mock
 
 from scripts.lean_sqlite import LeanPackInfo, sha256_file, verify_lean_database
 
@@ -21,6 +23,7 @@ LEARNING_PACK_COLUMNS = (
     "source_file_name",
     "source_sha256",
     "source_page_count",
+    "updated_at",
 )
 
 SOURCE_WORD_COLUMNS = (
@@ -97,6 +100,42 @@ class LeanSQLiteTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, r"invalid SQLite database"):
             verify_lean_database(path)
 
+    def test_verify_lean_database_rejects_missing_named_index(self) -> None:
+        path = self._create_valid_database()
+        self._execute_sql(path, "DROP INDEX learning_packs_language;")
+
+        with self.assertRaisesRegex(
+            ValueError,
+            r"missing required index learning_packs_language on learning_packs: "
+            r"expected columns \(language_code, updated_at\)",
+        ):
+            verify_lean_database(path)
+
+    def test_verify_lean_database_rejects_wrong_index_columns(self) -> None:
+        path = self._create_valid_database()
+        self._execute_sql(
+            path,
+            "DROP INDEX source_words_pack_sort;"
+            "CREATE INDEX source_words_pack_sort ON source_words (pack_id, headword);",
+        )
+
+        with self.assertRaisesRegex(
+            ValueError,
+            r"invalid required index source_words_pack_sort on source_words: "
+            r"expected columns \(pack_id, sort_index\), got \(pack_id, headword\)",
+        ):
+            verify_lean_database(path)
+
+    def test_verify_lean_database_rejects_oversized_file(self) -> None:
+        path = self._create_valid_database()
+
+        with mock.patch.object(lean_sqlite, "MAX_DATABASE_BYTES", 16, create=True):
+            with self.assertRaisesRegex(
+                ValueError,
+                r"database size exceeds limit: 16 bytes; got \d+ bytes",
+            ):
+                verify_lean_database(path)
+
     def test_verify_lean_database_rejects_malformed_questions_json(self) -> None:
         path = self._create_valid_database()
         self._execute_sql(
@@ -138,13 +177,17 @@ class LeanSQLiteTests(unittest.TestCase):
                 CREATE TABLE source_words (
                     {", ".join(SOURCE_WORD_COLUMNS)}
                 );
+                CREATE INDEX learning_packs_language
+                    ON learning_packs (language_code, updated_at);
+                CREATE INDEX source_words_pack_sort
+                    ON source_words (pack_id, sort_index);
                 PRAGMA user_version = 17;
                 """
             )
             connection.execute(
                 """
                 INSERT INTO learning_packs VALUES (
-                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                 )
                 """,
                 (
@@ -157,6 +200,7 @@ class LeanSQLiteTests(unittest.TestCase):
                     "word.csv",
                     "fixture-source-sha256",
                     12,
+                    1,
                 ),
             )
             connection.execute(

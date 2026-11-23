@@ -114,6 +114,7 @@ def _catalog_pack(pack: LeanPackInfo) -> dict:
     return {
         "file": pack.file_name,
         "title": pack.title,
+        "attribution": "DictionaryData",
         "description": pack.description,
         "language_code": pack.language_code,
         "category": categorize(pack.title),

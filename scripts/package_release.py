@@ -16,14 +16,32 @@ def build_archives(data_dir: Path, catalog_path: Path, dist_dir: Path) -> list[P
     catalog = json.loads(Path(catalog_path).read_text(encoding="utf-8"))
     data_path = Path(data_dir)
     dist_path = Path(dist_dir)
-    dist_path.mkdir(parents=True, exist_ok=True)
 
     release_version = catalog["release_version"]
     packs_by_category: dict[str, list[dict]] = {}
-    for entry in catalog.get("packs", []):
+    entries = catalog.get("packs", [])
+    for entry in entries:
+        file_name = entry.get("file")
+        if (
+            not isinstance(file_name, str)
+            or not file_name
+            or "/" in file_name
+            or "\\" in file_name
+            or Path(file_name).name != file_name
+        ):
+            raise ValueError(
+                f"catalog file must be a plain basename: {file_name!r}"
+            )
+    for entry in entries:
+        file_name = entry.get("file")
         if entry.get("rights_status") != "cleared":
-            continue
+            raise ValueError(
+                "pending entry with rights_status: "
+                f"{file_name} ({entry.get('rights_status')!r})"
+            )
         packs_by_category.setdefault(entry["category"], []).append(entry)
+
+    dist_path.mkdir(parents=True, exist_ok=True)
 
     archive_paths: list[Path] = []
     for category in sorted(packs_by_category):

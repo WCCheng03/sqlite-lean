@@ -26,6 +26,7 @@ LEARNING_PACK_COLUMNS = (
     "source_file_name",
     "source_sha256",
     "source_page_count",
+    "updated_at",
 )
 
 SOURCE_WORD_COLUMNS = (
@@ -65,6 +66,19 @@ class GenerateCatalogTests(unittest.TestCase):
         self.assertEqual(len(catalog["packs"]), 2)
         self.assertEqual([pack["file"] for pack in catalog["packs"]], ["first.db", "second.db"])
         self.assertEqual(provenance["evidence"], "EVID-DICTIONARYDATA-APACHE2-C71D239D")
+
+    def test_build_catalog_sets_attribution_for_every_pack(self) -> None:
+        data_dir = self.temp_path / "data"
+        data_dir.mkdir()
+        self._create_valid_database(data_dir / "first.db")
+        self._create_valid_database(data_dir / "second.db")
+
+        catalog, _ = build_catalog(data_dir, self.license_path)
+
+        self.assertEqual(
+            [pack["attribution"] for pack in catalog["packs"]],
+            ["DictionaryData", "DictionaryData"],
+        )
 
         for pack in catalog["packs"]:
             with self.subTest(file=pack["file"]):
@@ -167,13 +181,17 @@ class GenerateCatalogTests(unittest.TestCase):
                 CREATE TABLE source_words (
                     {", ".join(SOURCE_WORD_COLUMNS)}
                 );
+                CREATE INDEX learning_packs_language
+                    ON learning_packs (language_code, updated_at);
+                CREATE INDEX source_words_pack_sort
+                    ON source_words (pack_id, sort_index);
                 PRAGMA user_version = 17;
                 """
             )
             connection.execute(
                 """
                 INSERT INTO learning_packs VALUES (
-                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                 )
                 """,
                 (
@@ -186,6 +204,7 @@ class GenerateCatalogTests(unittest.TestCase):
                     "word.csv",
                     source_sha256,
                     12,
+                    1,
                 ),
             )
             connection.execute(

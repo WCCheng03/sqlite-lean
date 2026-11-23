@@ -9,7 +9,18 @@ from pathlib import Path
 
 
 EXPECTED_USER_VERSION: int = 17
+MAX_DATABASE_BYTES = 64 * 1024 * 1024
 EXPECTED_TABLES: tuple[str, str] = ("learning_packs", "source_words")
+REQUIRED_INDEXES: dict[str, tuple[str, tuple[str, ...]]] = {
+    "learning_packs_language": (
+        "learning_packs",
+        ("language_code", "updated_at"),
+    ),
+    "source_words_pack_sort": (
+        "source_words",
+        ("pack_id", "sort_index"),
+    ),
+}
 REQUIRED_COLUMNS: dict[str, set[str]] = {
     "learning_packs": {
         "id",
@@ -65,6 +76,12 @@ def sha256_file(path: Path) -> str:
 
 def verify_lean_database(path: Path) -> LeanPackInfo:
     database_path = Path(path)
+    size_bytes = database_path.stat().st_size
+    if size_bytes >= MAX_DATABASE_BYTES:
+        raise ValueError(
+            f"database size exceeds limit: {MAX_DATABASE_BYTES} bytes; "
+            f"got {size_bytes} bytes"
+        )
     uri = f"{database_path.resolve().as_uri()}?mode=ro"
 
     try:
@@ -113,6 +130,30 @@ def verify_lean_database(path: Path) -> LeanPackInfo:
                 if missing_columns:
                     raise ValueError(
                         f"missing required columns for {table_name}: {missing_columns}"
+                    )
+
+            for index_name, (
+                table_name,
+                expected_columns,
+            ) in REQUIRED_INDEXES.items():
+                index_names = {
+                    row[1]
+                    for row in connection.execute(f'PRAGMA index_list("{table_name}")')
+                }
+                if index_name not in index_names:
+                    raise ValueError(
+                        f"missing required index {index_name} on {table_name}: "
+                        f"expected columns ({', '.join(expected_columns)})"
+                    )
+                actual_columns = tuple(
+                    row[2]
+                    for row in connection.execute(f'PRAGMA index_info("{index_name}")')
+                )
+                if actual_columns != expected_columns:
+                    raise ValueError(
+                        f"invalid required index {index_name} on {table_name}: "
+                        f"expected columns ({', '.join(expected_columns)}), "
+                        f"got ({', '.join(actual_columns)})"
                     )
 
             pack_rows = connection.execute(
@@ -171,6 +212,6 @@ def verify_lean_database(path: Path) -> LeanPackInfo:
         source_sha256=source_sha256,
         word_count=word_count,
         question_count=question_count,
-        size_bytes=database_path.stat().st_size,
+        size_bytes=size_bytes,
         sha256=sha256_file(database_path),
     )

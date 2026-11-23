@@ -6,6 +6,7 @@
     {
       "file": "langrage-learning-content-dictionary-2003人教版三年级起点五年级上.db",
       "title": "2003人教版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2003人教版三年级起点五年级上）。，人民教育出版社，2003年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -29,6 +30,7 @@
     {
       "file": "langrage-learning-content-dictionary-2003人教版三年级起点五年级下.db",
       "title": "2003人教版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2003人教版三年级起点五年级下）。，人民教育出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -52,6 +54,7 @@
     {
       "file": "langrage-learning-content-dictionary-2003人教版三年级起点六年级下.db",
       "title": "2003人教版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2003人教版三年级起点六年级下）。，人民教育出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -75,6 +78,7 @@
     {
       "file": "langrage-learning-content-dictionary-2003人教版三年级起点四年级下.db",
       "title": "2003人教版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2003人教版三年级起点四年级下）。，人民教育出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -98,6 +102,7 @@
     {
       "file": "langrage-learning-content-dictionary-2004人教版三年级起点六年级上.db",
       "title": "2004人教版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2004人教版三年级起点六年级上）。，人民教育出版社，2004年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -121,6 +126,7 @@
     {
       "file": "langrage-learning-content-dictionary-2007人教版初中九年级.db",
       "title": "2007人教版初中九年级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2007人教版初中九年级）。，人民教育出版社，2007年6月第3版",
       "language_code": "en",
       "category": "middle_school",
@@ -144,6 +150,7 @@
     {
       "file": "langrage-learning-content-dictionary-2007人教版初中八年级下册.db",
       "title": "2007人教版初中八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2007人教版初中八年级下册）。，人民教育出版社，2007年11月第4版",
       "language_code": "en",
       "category": "middle_school",
@@ -167,6 +174,7 @@
     {
       "file": "langrage-learning-content-dictionary-2010星火四级词汇必背乱序版.db",
       "title": "2010星火四级词汇必背乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2010星火四级词汇必背乱序版）。，吉林出版集团有限责任公司，2010年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -190,6 +198,7 @@
     {
       "file": "langrage-learning-content-dictionary-2013四级词汇乱序版.db",
       "title": "2013四级词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2013四级词汇乱序版）。，西安交通大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -213,6 +222,7 @@
     {
       "file": "langrage-learning-content-dictionary-2013版四级词汇便携版.db",
       "title": "2013版四级词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2013版四级词汇便携版）。，西安交通大学出版社，2013年5月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -236,6 +246,7 @@
     {
       "file": "langrage-learning-content-dictionary-2013雅思真词汇（第3版）.db",
       "title": "2013雅思真词汇（第3版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2013雅思真词汇（第3版））。，中国对外翻译出版有限公司，2013年6月第3版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -259,6 +270,7 @@
     {
       "file": "langrage-learning-content-dictionary-2013雅思词汇乱序版.db",
       "title": "2013雅思词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2013雅思词汇乱序版）。，西安交通大学出版社，2013年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -282,6 +294,7 @@
     {
       "file": "langrage-learning-content-dictionary-2014星火六级词汇周计划.db",
       "title": "2014星火六级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2014星火六级词汇周计划）。，吉林出版集团有限责任公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -305,6 +318,7 @@
     {
       "file": "langrage-learning-content-dictionary-2014星火四级词汇必背乱序版.db",
       "title": "2014星火四级词汇必背乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2014星火四级词汇必背乱序版）。，吉林出版集团股份有限公司，2014年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -328,6 +342,7 @@
     {
       "file": "langrage-learning-content-dictionary-2014考研英语词汇红宝书.db",
       "title": "2014考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2014考研英语词汇红宝书）。，西北大学出版社，2014年2月第8版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -351,6 +366,7 @@
     {
       "file": "langrage-learning-content-dictionary-2014考研词汇便携版.db",
       "title": "2014考研词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2014考研词汇便携版）。，浙江教育出版社，2012年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -374,6 +390,7 @@
     {
       "file": "langrage-learning-content-dictionary-2015图解速记高中词汇乱序版.db",
       "title": "2015图解速记高中词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2015图解速记高中词汇乱序版）。，湖南师范大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -397,6 +414,7 @@
     {
       "file": "langrage-learning-content-dictionary-2015星火六级词汇周计划.db",
       "title": "2015星火六级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2015星火六级词汇周计划）。，吉林出版集团股份有限公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -420,6 +438,7 @@
     {
       "file": "langrage-learning-content-dictionary-2015考研英语词汇红宝书.db",
       "title": "2015考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2015考研英语词汇红宝书）。，西北大学出版社，2015年1月第9版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -443,6 +462,7 @@
     {
       "file": "langrage-learning-content-dictionary-2015考研词汇乱序版.db",
       "title": "2015考研词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2015考研词汇乱序版）。，群言出版社，2013年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -466,6 +486,7 @@
     {
       "file": "langrage-learning-content-dictionary-2015雅思真词汇（第4版）.db",
       "title": "2015雅思真词汇（第4版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2015雅思真词汇（第4版））。，中译出版社，2015年9月第4版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -489,6 +510,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016GRE核心词汇考法精析第2版.db",
       "title": "2016GRE核心词汇考法精析第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016GRE核心词汇考法精析第2版）。，群言出版社，2016年9月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -512,6 +534,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016同等学力人员考试词汇.db",
       "title": "2016同等学力人员考试词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016同等学力人员考试词汇）。，外文出版社，2016年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -535,6 +558,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016图解速记高中短语与句型.db",
       "title": "2016图解速记高中短语与句型",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016图解速记高中短语与句型）。，湖南师范大学出版社，2015年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -558,6 +582,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016思思大王六级一笑而过.db",
       "title": "2016思思大王六级一笑而过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016思思大王六级一笑而过）。，机械工业出版社，2017年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -581,6 +606,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016思思大王考研单词一笑而过.db",
       "title": "2016思思大王考研单词一笑而过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016思思大王考研单词一笑而过）。，机械工业出版社，2015年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -604,6 +630,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016恋练有词考研英语词汇.db",
       "title": "2016恋练有词考研英语词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016恋练有词考研英语词汇）。，群言出版社，2015年2月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -627,6 +654,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016考研英语词汇红宝书.db",
       "title": "2016考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016考研英语词汇红宝书）。，西北大学出版社",
       "language_code": "en",
       "category": "graduate_exam",
@@ -650,6 +678,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016雅思词汇乱序版.db",
       "title": "2016雅思词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016雅思词汇乱序版）。，浙江教育出版社，2015年2月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -673,6 +702,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016高中英语巧记3500词.db",
       "title": "2016高中英语巧记3500词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016高中英语巧记3500词）。，辽宁教育出版社，2010年12月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -696,6 +726,7 @@
     {
       "file": "langrage-learning-content-dictionary-2016高考英语词汇上海卷.db",
       "title": "2016高考英语词汇上海卷",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2016高考英语词汇上海卷）。，人民教育出版社，2015年10月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -719,6 +750,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017GRE核心词汇第2版（便携版）.db",
       "title": "2017GRE核心词汇第2版（便携版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017GRE核心词汇第2版（便携版））。，浙江教育出版社，2017年3月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -742,6 +774,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017何凯文考研英语必考词汇.db",
       "title": "2017何凯文考研英语必考词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017何凯文考研英语必考词汇）。，中国时代经济出版社，2014年8月第2版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -765,6 +798,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017图解速记高中短语与句型.db",
       "title": "2017图解速记高中短语与句型",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017图解速记高中短语与句型）。，湖南师范大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -788,6 +822,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017图解速记高中词汇乱序版.db",
       "title": "2017图解速记高中词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017图解速记高中词汇乱序版）。，湖南师范大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -811,6 +846,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017图解速记高中词汇正序版.db",
       "title": "2017图解速记高中词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017图解速记高中词汇正序版）。，湖南师范大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -834,6 +870,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017思思大王六级一笑而过.db",
       "title": "2017思思大王六级一笑而过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017思思大王六级一笑而过）。，机械工业出版社，2017年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -857,6 +894,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017恋练有词考研词组背多分.db",
       "title": "2017恋练有词考研词组背多分",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017恋练有词考研词组背多分）。，群言出版社，2016年7月第一版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -880,6 +918,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017考研大纲词汇（黄皮书）.db",
       "title": "2017考研大纲词汇（黄皮书）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017考研大纲词汇（黄皮书））。，世界图书出版公司，2016年4月第3版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -903,6 +942,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017考研英语词汇红宝书.db",
       "title": "2017考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017考研英语词汇红宝书）。，西北大学出版社，2016年1月第10版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -926,6 +966,7 @@
     {
       "file": "langrage-learning-content-dictionary-2017陈正康考研分频第2版.db",
       "title": "2017陈正康考研分频第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2017陈正康考研分频第2版）。，北京理工大学出版社有限责任公司，2014年5月第二版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -949,6 +990,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018何凯文考研英语必考词汇.db",
       "title": "2018何凯文考研英语必考词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018何凯文考研英语必考词汇）。，中国原子能出版社，2016年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -972,6 +1014,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018刘一男考研词汇速记指南.db",
       "title": "2018刘一男考研词汇速记指南",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018刘一男考研词汇速记指南）。，现代教育出版社，2016年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -995,6 +1038,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018命题人预测8套卷考研英语（一）.db",
       "title": "2018命题人预测8套卷考研英语（一）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018命题人预测8套卷考研英语（一））。，中国政法大学出版社，2017年10月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1018,6 +1062,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018恋练有词考研英语词汇.db",
       "title": "2018恋练有词考研英语词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018恋练有词考研英语词汇）。，群言出版社，2015年2月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1041,6 +1086,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018恋练有词考研词组背多分.db",
       "title": "2018恋练有词考研词组背多分",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018恋练有词考研词组背多分）。，群言出版社，2016年7月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1064,6 +1110,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018恋练有词考研高分必备锦囊.db",
       "title": "2018恋练有词考研高分必备锦囊",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018恋练有词考研高分必备锦囊）。",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1087,6 +1134,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018考研大纲词汇（黄皮书）.db",
       "title": "2018考研大纲词汇（黄皮书）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018考研大纲词汇（黄皮书））。，世界图书出版公司，2018年",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1110,6 +1158,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018考研英语词汇红宝书.db",
       "title": "2018考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018考研英语词汇红宝书）。，西北大学出版社，2017年1月第11版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1133,6 +1182,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018考研英语高分写作.db",
       "title": "2018考研英语高分写作",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018考研英语高分写作）。，群言出版社，2017年3月第1版 2017年4月第2次印刷",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1156,6 +1206,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018陈正康考研分频第3版.db",
       "title": "2018陈正康考研分频第3版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018陈正康考研分频第3版）。，中国政法大学出版社，2016年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1179,6 +1230,7 @@
     {
       "file": "langrage-learning-content-dictionary-2018高中英语巧记3500词.db",
       "title": "2018高中英语巧记3500词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2018高中英语巧记3500词）。，辽宁教育出版社，2011年6月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -1202,6 +1254,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019何凯文考研英语必考词汇.db",
       "title": "2019何凯文考研英语必考词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019何凯文考研英语必考词汇）。，中国原子能出版社，2017年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1225,6 +1278,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019刘一男考研词汇速记指南.db",
       "title": "2019刘一男考研词汇速记指南",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019刘一男考研词汇速记指南）。，中国原子能出版社，2017年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1248,6 +1302,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019恋练有词考研英语词汇.db",
       "title": "2019恋练有词考研英语词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019恋练有词考研英语词汇）。，群言出版社，2018年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1271,6 +1326,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019恋练有词考研英语词组.db",
       "title": "2019恋练有词考研英语词组",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019恋练有词考研英语词组）。，群言出版社，2018年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1294,6 +1350,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019恋练有词考研高分锦囊.db",
       "title": "2019恋练有词考研高分锦囊",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019恋练有词考研高分锦囊）。，群言出版社，2018年1月第一版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1317,6 +1374,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019李剑考研英语词汇真经.db",
       "title": "2019李剑考研英语词汇真经",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019李剑考研英语词汇真经）。，外语教学与研究出版社，2018年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1340,6 +1398,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019考研英语词汇红宝书.db",
       "title": "2019考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019考研英语词汇红宝书）。，西北大学出版社，2018年1月第12版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1363,6 +1422,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019考研高频核心词汇速记.db",
       "title": "2019考研高频核心词汇速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019考研高频核心词汇速记）。，中国原子能出版社，2017年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1386,6 +1446,7 @@
     {
       "file": "langrage-learning-content-dictionary-2019陈正康考研分频第4版全册.db",
       "title": "2019陈正康考研分频第4版全册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2019陈正康考研分频第4版全册）。，中国政法大学出版社，2017年2月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1409,6 +1470,7 @@
     {
       "file": "langrage-learning-content-dictionary-2020何凯文考研英语必考词汇.db",
       "title": "2020何凯文考研英语必考词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2020何凯文考研英语必考词汇）。，中国原子能出版社，2018年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1432,6 +1494,7 @@
     {
       "file": "langrage-learning-content-dictionary-2020恋练有词考研英语词汇.db",
       "title": "2020恋练有词考研英语词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2020恋练有词考研英语词汇）。，群言出版社，2019年1月第1版 2019年1月第1次印刷",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1455,6 +1518,7 @@
     {
       "file": "langrage-learning-content-dictionary-2020考研英语词汇红宝书.db",
       "title": "2020考研英语词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2020考研英语词汇红宝书）。，西北大学出版社，2019年1月第13版 2019年1月第1次印刷",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1478,6 +1542,7 @@
     {
       "file": "langrage-learning-content-dictionary-2020陈正康考研分频第5版上册.db",
       "title": "2020陈正康考研分频第5版上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2020陈正康考研分频第5版上册）。，中国政法大学出版社，2018年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1501,6 +1566,7 @@
     {
       "file": "langrage-learning-content-dictionary-2020陈正康考研分频第5版下册.db",
       "title": "2020陈正康考研分频第5版下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（2020陈正康考研分频第5版下册）。，中国政法大学出版社，2018年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1524,6 +1590,7 @@
     {
       "file": "langrage-learning-content-dictionary-570个单词轻松征服托福.db",
       "title": "570个单词轻松征服托福",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（570个单词轻松征服托福）。，机械工业出版社，2012年8月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1547,6 +1614,7 @@
     {
       "file": "langrage-learning-content-dictionary-5·3中考英语核心词汇.db",
       "title": "5·3中考英语核心词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（5·3中考英语核心词汇）。，教育科学出版社，首都师范大学出版社，2013年1月第4版",
       "language_code": "en",
       "category": "middle_school",
@@ -1570,6 +1638,7 @@
     {
       "file": "langrage-learning-content-dictionary-ACT必备核心词汇.db",
       "title": "ACT必备核心词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（ACT必备核心词汇）。，浙江教育出版社，2015年6月第3版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1593,6 +1662,7 @@
     {
       "file": "langrage-learning-content-dictionary-Academic Voc List (SM2).db",
       "title": "Academic Voc List (SM2)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（Academic Voc List (SM2)）。",
       "language_code": "en",
       "category": "other",
@@ -1616,6 +1686,7 @@
     {
       "file": "langrage-learning-content-dictionary-BEC中级词汇精选.db",
       "title": "BEC中级词汇精选",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（BEC中级词汇精选）。，北京语言大学出版社，2014年4月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1639,6 +1710,7 @@
     {
       "file": "langrage-learning-content-dictionary-BEC初级词汇精选.db",
       "title": "BEC初级词汇精选",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（BEC初级词汇精选）。，北京语言大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1662,6 +1734,7 @@
     {
       "file": "langrage-learning-content-dictionary-BEC词汇乱序版.db",
       "title": "BEC词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（BEC词汇乱序版）。，西安交通大学出版社，2014年2月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1685,6 +1758,7 @@
     {
       "file": "langrage-learning-content-dictionary-BEC高级词汇精选.db",
       "title": "BEC高级词汇精选",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（BEC高级词汇精选）。，北京语言大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1708,6 +1782,7 @@
     {
       "file": "langrage-learning-content-dictionary-GMAT词汇精选.db",
       "title": "GMAT词汇精选",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GMAT词汇精选）。，浙江教育出版社，2015年10月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1731,6 +1806,7 @@
     {
       "file": "langrage-learning-content-dictionary-GMAT词汇红宝书.db",
       "title": "GMAT词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GMAT词汇红宝书）。，群言出版社，2011年8月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1754,6 +1830,7 @@
     {
       "file": "langrage-learning-content-dictionary-GMAT词汇词以类记.db",
       "title": "GMAT词汇词以类记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GMAT词汇词以类记）。，群言出版社，2013年5月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1777,6 +1854,7 @@
     {
       "file": "langrage-learning-content-dictionary-GRE再要你命3000.db",
       "title": "GRE再要你命3000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GRE再要你命3000）。，群言出版社，2011年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1800,6 +1878,7 @@
     {
       "file": "langrage-learning-content-dictionary-GRE词汇精选乱序版.db",
       "title": "GRE词汇精选乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GRE词汇精选乱序版）。，群言出版社，2013年10月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1823,6 +1902,7 @@
     {
       "file": "langrage-learning-content-dictionary-GRE词汇精选（NEW）.db",
       "title": "GRE词汇精选（NEW）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GRE词汇精选（NEW））。，群言出版社（Qunyan Press），2013年1月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1846,6 +1926,7 @@
     {
       "file": "langrage-learning-content-dictionary-GRE高分必备短语搭配.db",
       "title": "GRE高分必备短语搭配",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（GRE高分必备短语搭配）。，浙江教育出版社，2014年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1869,6 +1950,7 @@
     {
       "file": "langrage-learning-content-dictionary-MBA词汇红宝书.db",
       "title": "MBA词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（MBA词汇红宝书）。，群言出版社，2007年9月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -1892,6 +1974,7 @@
     {
       "file": "langrage-learning-content-dictionary-PETS全国等级考试教材第三级.db",
       "title": "PETS全国等级考试教材第三级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（PETS全国等级考试教材第三级）。，外文出版社，2017年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -1915,6 +1998,7 @@
     {
       "file": "langrage-learning-content-dictionary-SAT巴朗词表乱序版.db",
       "title": "SAT巴朗词表乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（SAT巴朗词表乱序版）。，北京语言大学出版社，2015年5月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1938,6 +2022,7 @@
     {
       "file": "langrage-learning-content-dictionary-SAT词汇乱序版.db",
       "title": "SAT词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（SAT词汇乱序版）。，群言出版社，2012年8月",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1961,6 +2046,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEFLIBT 词以类记.db",
       "title": "TOEFLIBT 词以类记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEFLIBT 词以类记）。，群言出版社，2013年7月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -1984,6 +2070,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEFL托福45天突破版.db",
       "title": "TOEFL托福45天突破版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEFL托福45天突破版）。，群言出版社（Qunyan Press），2013年8月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -2007,6 +2094,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEFL托福词汇乱序版.db",
       "title": "TOEFL托福词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEFL托福词汇乱序版）。，西安交通大学出版社，2014年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -2030,6 +2118,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEFL托福词汇正序版.db",
       "title": "TOEFL托福词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEFL托福词汇正序版）。，西安交通大学出版社，2014年8月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -2053,6 +2142,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEFL核心词汇21天突破.db",
       "title": "TOEFL核心词汇21天突破",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEFL核心词汇21天突破）。，外文出版社，2016年7月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -2076,6 +2166,7 @@
     {
       "file": "langrage-learning-content-dictionary-TOEIC 990分核心词汇.db",
       "title": "TOEIC 990分核心词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（TOEIC 990分核心词汇）。，群言出版社，2010年4月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -2099,6 +2190,7 @@
     {
       "file": "langrage-learning-content-dictionary-The Oxford 3000 - American.db",
       "title": "The Oxford 3000 - American",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（The Oxford 3000 - American）。，Oxford University Press",
       "language_code": "en",
       "category": "other",
@@ -2122,6 +2214,7 @@
     {
       "file": "langrage-learning-content-dictionary-The Oxford 3000 - English.db",
       "title": "The Oxford 3000 - English",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（The Oxford 3000 - English）。，Oxford University Press",
       "language_code": "en",
       "category": "other",
@@ -2145,6 +2238,7 @@
     {
       "file": "langrage-learning-content-dictionary-Word It! 优先顺序高考单词.db",
       "title": "Word It! 优先顺序高考单词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（Word It! 优先顺序高考单词）。，机械工业出版社，2016年1月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -2168,6 +2262,7 @@
     {
       "file": "langrage-learning-content-dictionary-上海市初中英语教学基本要求.db",
       "title": "上海市初中英语教学基本要求",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（上海市初中英语教学基本要求）。，上海教育出版社，2008年11月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -2191,6 +2286,7 @@
     {
       "file": "langrage-learning-content-dictionary-专八词汇乱序版.db",
       "title": "专八词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专八词汇乱序版）。，西安交通大学出版社，2013年12月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -2214,6 +2310,7 @@
     {
       "file": "langrage-learning-content-dictionary-专八词汇便携版.db",
       "title": "专八词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专八词汇便携版）。，西安交通大学出版社，2012年6月第1版",
       "language_code": "en",
       "category": "english_major",
@@ -2237,6 +2334,7 @@
     {
       "file": "langrage-learning-content-dictionary-专八词汇正序版.db",
       "title": "专八词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专八词汇正序版）。，群言出版社，2010年9月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -2260,6 +2358,7 @@
     {
       "file": "langrage-learning-content-dictionary-专升本英语词汇40天一本通.db",
       "title": "专升本英语词汇40天一本通",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专升本英语词汇40天一本通）。，光明日报出版社，2008年11月第1版",
       "language_code": "en",
       "category": "other",
@@ -2283,6 +2382,7 @@
     {
       "file": "langrage-learning-content-dictionary-专四词汇乱序版.db",
       "title": "专四词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专四词汇乱序版）。，西安交通大学出版社，2014年4月第1版",
       "language_code": "en",
       "category": "english_major",
@@ -2306,6 +2406,7 @@
     {
       "file": "langrage-learning-content-dictionary-专四词汇正序版.db",
       "title": "专四词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专四词汇正序版）。，群言出版社，2013年7月第1版",
       "language_code": "en",
       "category": "english_major",
@@ -2329,6 +2430,7 @@
     {
       "file": "langrage-learning-content-dictionary-专四词汇突破8000新题型.db",
       "title": "专四词汇突破8000新题型",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（专四词汇突破8000新题型）。，世界图书出版公司，2015年9月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -2352,6 +2454,7 @@
     {
       "file": "langrage-learning-content-dictionary-中学英语词汇速记速诀（高考）.db",
       "title": "中学英语词汇速记速诀（高考）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（中学英语词汇速记速诀（高考））。，世界图书出版公司，2013年7月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -2375,6 +2478,7 @@
     {
       "file": "langrage-learning-content-dictionary-中科院研究生硕士博士词汇速记.db",
       "title": "中科院研究生硕士博士词汇速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（中科院研究生硕士博士词汇速记）。，北京理工大学出版社，2006年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -2398,6 +2502,7 @@
     {
       "file": "langrage-learning-content-dictionary-于慧考研真题100篇词汇分册.db",
       "title": "于慧考研真题100篇词汇分册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（于慧考研真题100篇词汇分册）。，光明日报出版社",
       "language_code": "en",
       "category": "graduate_exam",
@@ -2421,6 +2526,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点一年级上.db",
       "title": "人教版一年级起点一年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点一年级上）。，人民教育出版社，2012年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2444,6 +2550,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点一年级下.db",
       "title": "人教版一年级起点一年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点一年级下）。，人民教育出版社，2012年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2467,6 +2574,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点三年级上.db",
       "title": "人教版一年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点三年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2490,6 +2598,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点三年级下.db",
       "title": "人教版一年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点三年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2513,6 +2622,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点二年级上.db",
       "title": "人教版一年级起点二年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点二年级上）。，人民教育出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2536,6 +2646,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点二年级下.db",
       "title": "人教版一年级起点二年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点二年级下）。，人民教育出版社，2013年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2559,6 +2670,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点五年级上.db",
       "title": "人教版一年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点五年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2582,6 +2694,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点五年级下.db",
       "title": "人教版一年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点五年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2605,6 +2718,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点六年级上.db",
       "title": "人教版一年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点六年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2628,6 +2742,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点六年级下.db",
       "title": "人教版一年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点六年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2651,6 +2766,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点四年级上.db",
       "title": "人教版一年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点四年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2674,6 +2790,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版一年级起点四年级下.db",
       "title": "人教版一年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版一年级起点四年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2697,6 +2814,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点三年级上.db",
       "title": "人教版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点三年级上）。，人民教育出版社，2012年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2720,6 +2838,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点三年级下.db",
       "title": "人教版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点三年级下）。，人民教育出版社，2013年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2743,6 +2862,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点五年级上.db",
       "title": "人教版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点五年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2766,6 +2886,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点五年级下.db",
       "title": "人教版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点五年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2789,6 +2910,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点六年级上.db",
       "title": "人教版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点六年级上）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2812,6 +2934,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点六年级下.db",
       "title": "人教版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点六年级下）。，人民教育出版社，2014年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2835,6 +2958,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点四年级上.db",
       "title": "人教版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点四年级上）。，人民教育出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2858,6 +2982,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版三年级起点四年级下.db",
       "title": "人教版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版三年级起点四年级下）。，人民教育出版社，2013年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -2881,6 +3006,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版初中英语七年级上册.db",
       "title": "人教版初中英语七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版初中英语七年级上册）。，人民教育出版社，2013年6月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -2904,6 +3030,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版初中英语七年级下册.db",
       "title": "人教版初中英语七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版初中英语七年级下册）。，人民教育出版社，2012年10月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -2927,6 +3054,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版初中英语九年级全册.db",
       "title": "人教版初中英语九年级全册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版初中英语九年级全册）。，人民教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -2950,6 +3078,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版初中英语八年级上册.db",
       "title": "人教版初中英语八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版初中英语八年级上册）。，人民教育出版社，2013年6月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -2973,6 +3102,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版初中英语八年级下册.db",
       "title": "人教版初中英语八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版初中英语八年级下册）。，人民教育出版社，2013年10月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -2996,6 +3126,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语1 - 必修.db",
       "title": "人教版高中英语1 - 必修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语1 - 必修）。，人民教育出版社，2007年1月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3019,6 +3150,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语10 - 选修.db",
       "title": "人教版高中英语10 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语10 - 选修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3042,6 +3174,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语11 - 选修.db",
       "title": "人教版高中英语11 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语11 - 选修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3065,6 +3198,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语2 - 必修.db",
       "title": "人教版高中英语2 - 必修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语2 - 必修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3088,6 +3222,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语3 - 必修.db",
       "title": "人教版高中英语3 - 必修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语3 - 必修）。，人民教育出版社，2007年5月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3111,6 +3246,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语4 - 必修.db",
       "title": "人教版高中英语4 - 必修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语4 - 必修）。，人民教育出版社，2007年5月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3134,6 +3270,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语5 - 必修.db",
       "title": "人教版高中英语5 - 必修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语5 - 必修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3157,6 +3294,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语6 - 选修.db",
       "title": "人教版高中英语6 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语6 - 选修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3180,6 +3318,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语7 - 选修.db",
       "title": "人教版高中英语7 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语7 - 选修）。，人民教育出版社，2007年2月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3203,6 +3342,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语8 - 选修.db",
       "title": "人教版高中英语8 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语8 - 选修）。，人民教育出版社，2007年2月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3226,6 +3366,7 @@
     {
       "file": "langrage-learning-content-dictionary-人教版高中英语9 - 选修.db",
       "title": "人教版高中英语9 - 选修",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（人教版高中英语9 - 选修）。，人民教育出版社，2007年4月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -3249,6 +3390,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语七年级上册.db",
       "title": "仁爱版初中英语七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语七年级上册）。，科学普及出版社，2013年4月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3272,6 +3414,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语七年级下册.db",
       "title": "仁爱版初中英语七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语七年级下册）。，科学普及出版社，2012年12月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3295,6 +3438,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语九年级上册.db",
       "title": "仁爱版初中英语九年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语九年级上册）。，科学普及出版社，2014年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3318,6 +3462,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语九年级下册.db",
       "title": "仁爱版初中英语九年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语九年级下册）。，科学普及出版社，2014年11月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3341,6 +3486,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语八年级上册.db",
       "title": "仁爱版初中英语八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语八年级上册）。，科学普及出版社，2013年4月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3364,6 +3510,7 @@
     {
       "file": "langrage-learning-content-dictionary-仁爱版初中英语八年级下册.db",
       "title": "仁爱版初中英语八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（仁爱版初中英语八年级下册）。，科学普及出版社，2013年10月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -3387,6 +3534,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国成人本科词汇周计划.db",
       "title": "全国成人本科词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国成人本科词汇周计划）。，中国人民大学出版社，2012年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -3410,6 +3558,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国等级考试词汇必备第一级.db",
       "title": "全国等级考试词汇必备第一级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国等级考试词汇必备第一级）。，外文出版社有限责任公司，2016年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -3433,6 +3582,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国等级考试词汇必备第三级.db",
       "title": "全国等级考试词汇必备第三级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国等级考试词汇必备第三级）。，外文出版社有限责任公司，2016年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -3456,6 +3606,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国等级考试词汇必备第二级.db",
       "title": "全国等级考试词汇必备第二级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国等级考试词汇必备第二级）。，外文出版社有限责任公司，2016年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -3479,6 +3630,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国等级考试词汇必备第五级.db",
       "title": "全国等级考试词汇必备第五级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国等级考试词汇必备第五级）。，外文出版社，2016年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -3502,6 +3654,7 @@
     {
       "file": "langrage-learning-content-dictionary-全国等级考试词汇必备第四级.db",
       "title": "全国等级考试词汇必备第四级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全国等级考试词汇必备第四级）。，外文出版社，2016年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3525,6 +3678,7 @@
     {
       "file": "langrage-learning-content-dictionary-全新版大学英语1 (第二版).db",
       "title": "全新版大学英语1 (第二版)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全新版大学英语1 (第二版)）。，上海外语教育出版社，2014年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -3548,6 +3702,7 @@
     {
       "file": "langrage-learning-content-dictionary-全新版大学英语2 (第二版).db",
       "title": "全新版大学英语2 (第二版)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全新版大学英语2 (第二版)）。，上海外语教育出版社，2014年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -3571,6 +3726,7 @@
     {
       "file": "langrage-learning-content-dictionary-全新版大学英语3 (第二版).db",
       "title": "全新版大学英语3 (第二版)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全新版大学英语3 (第二版)）。，上海外语教育出版社，2014年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -3594,6 +3750,7 @@
     {
       "file": "langrage-learning-content-dictionary-全新版大学英语4 (第二版).db",
       "title": "全新版大学英语4 (第二版)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（全新版大学英语4 (第二版)）。，上海外语教育出版社，2014年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -3617,6 +3774,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级英语新大纲词汇表.db",
       "title": "六级英语新大纲词汇表",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级英语新大纲词汇表）。，浙江教育出版社，2016年12月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3640,6 +3798,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇乱序版-32bb90e8.db",
       "title": "六级词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇乱序版）。，西安交通大学出版社，2014年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3663,6 +3822,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇乱序版-5c06496d.db",
       "title": "六级词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇乱序版）。，海豚出版社，2018年1月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3686,6 +3846,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇便携版.db",
       "title": "六级词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇便携版）。，浙江教育出版社，2011年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3709,6 +3870,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇分频精讲速记.db",
       "title": "六级词汇分频精讲速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇分频精讲速记）。，西安交通大学出版社，2015年10月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3732,6 +3894,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇正序版.db",
       "title": "六级词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇正序版）。，西安交通大学出版社，2013年8月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3755,6 +3918,7 @@
     {
       "file": "langrage-learning-content-dictionary-六级词汇词以类记.db",
       "title": "六级词汇词以类记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（六级词汇词以类记）。，西安交通大学出版社，2014年1月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -3778,6 +3942,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点七年级上册.db",
       "title": "冀教版三年级起点七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点七年级上册）。，河北教育出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3801,6 +3966,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点七年级下册.db",
       "title": "冀教版三年级起点七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点七年级下册）。，河北教育出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3824,6 +3990,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点三年级上.db",
       "title": "冀教版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点三年级上）。，河北教育出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3847,6 +4014,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点三年级下.db",
       "title": "冀教版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点三年级下）。，河北教育出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3870,6 +4038,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点九年级全册.db",
       "title": "冀教版三年级起点九年级全册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点九年级全册）。，河北教育出版社，2014年5月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3893,6 +4062,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点五年级上.db",
       "title": "冀教版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点五年级上）。，河北教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3916,6 +4086,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点五年级下.db",
       "title": "冀教版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点五年级下）。，河北教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3939,6 +4110,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点八年级上册.db",
       "title": "冀教版三年级起点八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点八年级上册）。，河北教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3962,6 +4134,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点八年级下册.db",
       "title": "冀教版三年级起点八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点八年级下册）。，河北教育出版社，2013年11月第1版",
       "language_code": "en",
       "category": "primary",
@@ -3985,6 +4158,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点六年级上.db",
       "title": "冀教版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点六年级上）。，河北教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4008,6 +4182,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点六年级下.db",
       "title": "冀教版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点六年级下）。，河北教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4031,6 +4206,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点四年级上.db",
       "title": "冀教版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点四年级上）。，河北教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4054,6 +4230,7 @@
     {
       "file": "langrage-learning-content-dictionary-冀教版三年级起点四年级下.db",
       "title": "冀教版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（冀教版三年级起点四年级下）。，河北教育出版社、DC加拿大国际交流中心，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4077,6 +4254,7 @@
     {
       "file": "langrage-learning-content-dictionary-初中考点精练英语词汇（中考）.db",
       "title": "初中考点精练英语词汇（中考）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（初中考点精练英语词汇（中考））。，广东人民出版社，2012年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -4100,6 +4278,7 @@
     {
       "file": "langrage-learning-content-dictionary-初中英语词汇乱序版.db",
       "title": "初中英语词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（初中英语词汇乱序版）。，浙江教育出版社，2015年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -4123,6 +4302,7 @@
     {
       "file": "langrage-learning-content-dictionary-剑桥国际英语教程入门级.db",
       "title": "剑桥国际英语教程入门级",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（剑桥国际英语教程入门级）。，外语教学与研究出版社、剑桥大学出版社，2007年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -4146,6 +4326,7 @@
     {
       "file": "langrage-learning-content-dictionary-剑桥国际英语教程第1册.db",
       "title": "剑桥国际英语教程第1册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（剑桥国际英语教程第1册）。，外语教学与研究出版社、剑桥大学出版社，2007年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -4169,6 +4350,7 @@
     {
       "file": "langrage-learning-content-dictionary-剑桥国际英语教程第2册.db",
       "title": "剑桥国际英语教程第2册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（剑桥国际英语教程第2册）。，外语教学与研究出版社、剑桥大学出版社，2007年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -4192,6 +4374,7 @@
     {
       "file": "langrage-learning-content-dictionary-剑桥国际英语教程第3册.db",
       "title": "剑桥国际英语教程第3册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（剑桥国际英语教程第3册）。，外语教学与研究出版社、剑桥大学出版社，2007年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -4215,6 +4398,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京成人本科1000核心词汇.db",
       "title": "北京成人本科1000核心词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京成人本科1000核心词汇）。，中国人民大学出版社，2011年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -4238,6 +4422,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京成人本科词汇必备.db",
       "title": "北京成人本科词汇必备",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京成人本科词汇必备）。，中国人民大学出版社，2011年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -4261,6 +4446,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点一年级上.db",
       "title": "北京版一年级起点一年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点一年级上）。，北京出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4284,6 +4470,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点一年级下.db",
       "title": "北京版一年级起点一年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点一年级下）。，北京出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4307,6 +4494,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点三年级上.db",
       "title": "北京版一年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点三年级上）。，北京出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4330,6 +4518,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点三年级下.db",
       "title": "北京版一年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点三年级下）。，北京出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4353,6 +4542,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点二年级上.db",
       "title": "北京版一年级起点二年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点二年级上）。，北京出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4376,6 +4566,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点二年级下.db",
       "title": "北京版一年级起点二年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点二年级下）。，北京出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4399,6 +4590,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点五年级上.db",
       "title": "北京版一年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点五年级上）。，北京出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4422,6 +4614,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点五年级下.db",
       "title": "北京版一年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点五年级下）。，北京出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4445,6 +4638,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点六年级上.db",
       "title": "北京版一年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点六年级上）。，北京出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4468,6 +4662,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点六年级下.db",
       "title": "北京版一年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点六年级下）。，北京出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4491,6 +4686,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点四年级上.db",
       "title": "北京版一年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点四年级上）。，北京出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4514,6 +4710,7 @@
     {
       "file": "langrage-learning-content-dictionary-北京版一年级起点四年级下.db",
       "title": "北京版一年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北京版一年级起点四年级下）。，北京出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4537,6 +4734,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点一年级上.db",
       "title": "北师大版一年级起点一年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点一年级上）。，北京师范大学出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4560,6 +4758,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点一年级下.db",
       "title": "北师大版一年级起点一年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点一年级下）。，北京师范大学出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4583,6 +4782,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点三年级上.db",
       "title": "北师大版一年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点三年级上）。，北京师范大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4606,6 +4806,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点三年级下.db",
       "title": "北师大版一年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点三年级下）。，北京师范大学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4629,6 +4830,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点二年级上.db",
       "title": "北师大版一年级起点二年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点二年级上）。，北京师范大学出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4652,6 +4854,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点二年级下.db",
       "title": "北师大版一年级起点二年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点二年级下）。，北京师范大学出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4675,6 +4878,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点五年级上.db",
       "title": "北师大版一年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点五年级上）。，北京师范大学出版社，2016年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4698,6 +4902,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点五年级下.db",
       "title": "北师大版一年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点五年级下）。，北京师范大学出版社，2008年12月第2版",
       "language_code": "en",
       "category": "primary",
@@ -4721,6 +4926,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点六年级上.db",
       "title": "北师大版一年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点六年级上）。，北京师范大学出版社，2006年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4744,6 +4950,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点六年级下.db",
       "title": "北师大版一年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点六年级下）。，北京师范大学出版社，2006年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4767,6 +4974,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点四年级上.db",
       "title": "北师大版一年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点四年级上）。，北京师范大学出版社，2015年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4790,6 +4998,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版一年级起点四年级下.db",
       "title": "北师大版一年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版一年级起点四年级下）。，北京师范大学出版社，2015年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4813,6 +5022,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点三年级上.db",
       "title": "北师大版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点三年级上）。，北京师范大学出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4836,6 +5046,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点三年级下.db",
       "title": "北师大版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点三年级下）。，北京师范大学出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4859,6 +5070,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点五年级上.db",
       "title": "北师大版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点五年级上）。，北京师范大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4882,6 +5094,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点五年级下.db",
       "title": "北师大版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点五年级下）。，北京师范大学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4905,6 +5118,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点六年级上.db",
       "title": "北师大版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点六年级上）。，北京师范大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4928,6 +5142,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点六年级下.db",
       "title": "北师大版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点六年级下）。，北京师范大学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4951,6 +5166,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点四年级上.db",
       "title": "北师大版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点四年级上）。，北京师范大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4974,6 +5190,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版三年级起点四年级下.db",
       "title": "北师大版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版三年级起点四年级下）。，北京师范大学出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -4997,6 +5214,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语必修模块1.db",
       "title": "北师大版高中英语必修模块1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语必修模块1）。，北京师范大学出版社，2009年3月第4版",
       "language_code": "en",
       "category": "high_school",
@@ -5020,6 +5238,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语必修模块2.db",
       "title": "北师大版高中英语必修模块2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语必修模块2）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5043,6 +5262,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语必修模块3.db",
       "title": "北师大版高中英语必修模块3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语必修模块3）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5066,6 +5286,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语必修模块4.db",
       "title": "北师大版高中英语必修模块4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语必修模块4）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5089,6 +5310,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语必修模块5.db",
       "title": "北师大版高中英语必修模块5",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语必修模块5）。，北京师范大学出版社，2009年3月第4版",
       "language_code": "en",
       "category": "high_school",
@@ -5112,6 +5334,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块10.db",
       "title": "北师大版高中英语选修模块10",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块10）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5135,6 +5358,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块11.db",
       "title": "北师大版高中英语选修模块11",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块11）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5158,6 +5382,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块6.db",
       "title": "北师大版高中英语选修模块6",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块6）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5181,6 +5406,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块7.db",
       "title": "北师大版高中英语选修模块7",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块7）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5204,6 +5430,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块8.db",
       "title": "北师大版高中英语选修模块8",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块8）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5227,6 +5454,7 @@
     {
       "file": "langrage-learning-content-dictionary-北师大版高中英语选修模块9.db",
       "title": "北师大版高中英语选修模块9",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（北师大版高中英语选修模块9）。，北京师范大学出版社，2009年3月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -5250,6 +5478,7 @@
     {
       "file": "langrage-learning-content-dictionary-十天搞定六级词汇便携版.db",
       "title": "十天搞定六级词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（十天搞定六级词汇便携版）。，浙江教育出版社，2017年10月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5273,6 +5502,7 @@
     {
       "file": "langrage-learning-content-dictionary-十天搞定四级词汇便携版.db",
       "title": "十天搞定四级词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（十天搞定四级词汇便携版）。，浙江教育出版社，2016年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5296,6 +5526,7 @@
     {
       "file": "langrage-learning-content-dictionary-十天搞定考研词汇乱序版.db",
       "title": "十天搞定考研词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（十天搞定考研词汇乱序版）。，浙江教育出版社，2016年9月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5319,6 +5550,7 @@
     {
       "file": "langrage-learning-content-dictionary-十天搞定考研词汇乱序版（第2版）.db",
       "title": "十天搞定考研词汇乱序版（第2版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（十天搞定考研词汇乱序版（第2版））。，浙江教育出版社，2019年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5342,6 +5574,7 @@
     {
       "file": "langrage-learning-content-dictionary-十天搞定考研词汇便携版.db",
       "title": "十天搞定考研词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（十天搞定考研词汇便携版）。，浙江教育出版社，2015年8月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5365,6 +5598,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研专八词汇突破13000新题型.db",
       "title": "华研专八词汇突破13000新题型",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研专八词汇突破13000新题型）。，世界图书出版广东有限公司，2015年9月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -5388,6 +5622,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研六级词汇念念不忘1基础本.db",
       "title": "华研六级词汇念念不忘1基础本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研六级词汇念念不忘1基础本）。，世界图书出版广东有限公司，2015年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5411,6 +5646,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研六级词汇念念不忘2阅读本.db",
       "title": "华研六级词汇念念不忘2阅读本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研六级词汇念念不忘2阅读本）。，世界图书出版广东有限公司，2015年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5434,6 +5670,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研六级词汇念念不忘3便携本.db",
       "title": "华研六级词汇念念不忘3便携本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研六级词汇念念不忘3便携本）。，世界图书出版广东有限公司，2015年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5457,6 +5694,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研考研英语二念念不忘便携本.db",
       "title": "华研考研英语二念念不忘便携本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研考研英语二念念不忘便携本）。，汕头大学出版社",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5480,6 +5718,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研考研英语二念念不忘基础本.db",
       "title": "华研考研英语二念念不忘基础本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研考研英语二念念不忘基础本）。，汕头大学出版社，2015年7月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5503,6 +5742,7 @@
     {
       "file": "langrage-learning-content-dictionary-华研考研英语二念念不忘阅读本.db",
       "title": "华研考研英语二念念不忘阅读本",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（华研考研英语二念念不忘阅读本）。，汕头大学出版社",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5526,6 +5766,7 @@
     {
       "file": "langrage-learning-content-dictionary-单词之间考研词汇.db",
       "title": "单词之间考研词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（单词之间考研词汇）。，北京理工大学出版社，2018年10月第1版 2018年10月第1次印刷",
       "language_code": "en",
       "category": "graduate_exam",
@@ -5549,6 +5790,7 @@
     {
       "file": "langrage-learning-content-dictionary-四六级常考核心词组1500新题型.db",
       "title": "四六级常考核心词组1500新题型",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四六级常考核心词组1500新题型）。，浙江教育出版社，2015年9月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5572,6 +5814,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级英语新大纲词汇表.db",
       "title": "四级英语新大纲词汇表",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级英语新大纲词汇表）。，浙江教育出版社，2016年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5595,6 +5838,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级词汇 词以类记.db",
       "title": "四级词汇 词以类记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级词汇 词以类记）。，浙江教育出版社，2015年10月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5618,6 +5862,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级词汇乱序版.db",
       "title": "四级词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级词汇乱序版）。，海豚出版社，2017年12月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5641,6 +5886,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级词汇便携版.db",
       "title": "四级词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级词汇便携版）。，浙江教育出版社，2015年1月第2版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5664,6 +5910,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级词汇分频精讲速记.db",
       "title": "四级词汇分频精讲速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级词汇分频精讲速记）。，浙江教育出版社，2017年2月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5687,6 +5934,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级词汇正序版.db",
       "title": "四级词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级词汇正序版）。，西安交通大学出版社，2013年11月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5710,6 +5958,7 @@
     {
       "file": "langrage-learning-content-dictionary-四级高频词汇2000.db",
       "title": "四级高频词汇2000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（四级高频词汇2000）。",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -5733,6 +5982,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点三年级上.db",
       "title": "外研版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点三年级上）。，外语教学与研究出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5756,6 +6006,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点三年级下.db",
       "title": "外研版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点三年级下）。，外语教学与研究出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5779,6 +6030,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点五年级上.db",
       "title": "外研版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点五年级上）。，外语教学与研究出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5802,6 +6054,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点五年级下.db",
       "title": "外研版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点五年级下）。，外语教学与研究出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5825,6 +6078,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点六年级上.db",
       "title": "外研版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点六年级上）。，外语教学与研究出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5848,6 +6102,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点六年级下.db",
       "title": "外研版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点六年级下）。，外语教学与研究出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5871,6 +6126,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点四年级上.db",
       "title": "外研版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点四年级上）。，外语教学与研究出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5894,6 +6150,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研版三年级起点四年级下.db",
       "title": "外研版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研版三年级起点四年级下）。，外语教学与研究出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -5917,6 +6174,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语七年级上册.db",
       "title": "外研社初中英语七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语七年级上册）。，外语教学与研究出版社，2012年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -5940,6 +6198,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语七年级下册.db",
       "title": "外研社初中英语七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语七年级下册）。，外语教学与研究出版社，2012年12月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -5963,6 +6222,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语九年级上册.db",
       "title": "外研社初中英语九年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语九年级上册）。，外语教学与研究出版社，2014年6月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -5986,6 +6246,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语九年级下册.db",
       "title": "外研社初中英语九年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语九年级下册）。，外语教学与研究出版社，2014年10月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -6009,6 +6270,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语八年级上册.db",
       "title": "外研社初中英语八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语八年级上册）。，外语教学与研究出版社，2013年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -6032,6 +6294,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社初中英语八年级下册.db",
       "title": "外研社初中英语八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社初中英语八年级下册）。，外语教学与研究出版社，2013年12月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -6055,6 +6318,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 必修1.db",
       "title": "外研社高中英语 必修1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 必修1）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6078,6 +6342,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 必修2.db",
       "title": "外研社高中英语 必修2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 必修2）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6101,6 +6366,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 必修3.db",
       "title": "外研社高中英语 必修3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 必修3）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6124,6 +6390,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 必修4.db",
       "title": "外研社高中英语 必修4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 必修4）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6147,6 +6414,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 必修5.db",
       "title": "外研社高中英语 必修5",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 必修5）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6170,6 +6438,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修10.db",
       "title": "外研社高中英语 选修10",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修10）。，外语教学与研究出版社，2006年8月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6193,6 +6462,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修11.db",
       "title": "外研社高中英语 选修11",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修11）。，外语教学与研究出版社，2006年12月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6216,6 +6486,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修6.db",
       "title": "外研社高中英语 选修6",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修6）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6239,6 +6510,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修7.db",
       "title": "外研社高中英语 选修7",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修7）。，外语教学与研究出版社，2006年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6262,6 +6534,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修8.db",
       "title": "外研社高中英语 选修8",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修8）。，外语教学与研究出版社，2006年8月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6285,6 +6558,7 @@
     {
       "file": "langrage-learning-content-dictionary-外研社高中英语 选修9.db",
       "title": "外研社高中英语 选修9",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（外研社高中英语 选修9）。，外语教学与研究出版社，2006年8月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -6308,6 +6582,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学四级考试词汇黑白记忆.db",
       "title": "大学四级考试词汇黑白记忆",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学四级考试词汇黑白记忆）。，外语教学与研究出版社，2013年12月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6331,6 +6606,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学生英语竞赛C类本科生核心词汇2000.db",
       "title": "大学生英语竞赛C类本科生核心词汇2000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学生英语竞赛C类本科生核心词汇2000）。，中国石化出版社，2016年9月第1版",
       "language_code": "en",
       "category": "other",
@@ -6354,6 +6630,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语四六级词组必备.db",
       "title": "大学英语四六级词组必备",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语四六级词组必备）。，西安交通大学出版社，2014年3月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6377,6 +6654,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读1（第三版）.db",
       "title": "大学英语精读1（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读1（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6400,6 +6678,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读2（第三版）.db",
       "title": "大学英语精读2（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读2（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6423,6 +6702,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读3（第三版）.db",
       "title": "大学英语精读3（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读3（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6446,6 +6726,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读4（第三版）.db",
       "title": "大学英语精读4（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读4（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6469,6 +6750,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读5（第三版）.db",
       "title": "大学英语精读5（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读5（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6492,6 +6774,7 @@
     {
       "file": "langrage-learning-content-dictionary-大学英语精读6（第三版）.db",
       "title": "大学英语精读6（第三版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（大学英语精读6（第三版））。，上海外语教育出版社，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -6515,6 +6798,7 @@
     {
       "file": "langrage-learning-content-dictionary-小学英语升学夺冠知识大集结.db",
       "title": "小学英语升学夺冠知识大集结",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（小学英语升学夺冠知识大集结）。，长春出版社，2015年9月第3版",
       "language_code": "en",
       "category": "primary",
@@ -6538,6 +6822,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点三年级上.db",
       "title": "广东版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点三年级上）。，广东人民出版社，2002年8月第1版 2012年6月第2版 2016年7月第16次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6561,6 +6846,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点三年级下.db",
       "title": "广东版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点三年级下）。，广东人民出版社，2002年12月第1版 2013年1月第2版 2015年12月第14次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6584,6 +6870,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点五年级上.db",
       "title": "广东版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点五年级上）。，广东人民出版社，2014年7月第1版 2016年7月第3次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6607,6 +6894,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点五年级下.db",
       "title": "广东版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点五年级下）。，广东人民出版社，2014年12月第1版 2015年12月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6630,6 +6918,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点六年级上.db",
       "title": "广东版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点六年级上）。，广东人民出版社，2014年7月第1版 2016年7月第3次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6653,6 +6942,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点六年级下.db",
       "title": "广东版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点六年级下）。，广东人民出版社，2014年12月第1版 2015年12月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6676,6 +6966,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点四年级上.db",
       "title": "广东版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点四年级上）。，广东人民出版社，2002年8月第1版 2013年6月第2版 2016年7月第15次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6699,6 +6990,7 @@
     {
       "file": "langrage-learning-content-dictionary-广东版三年级起点四年级下.db",
       "title": "广东版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广东版三年级起点四年级下）。，广东人民出版社，2002年12月第1版 2013年12月第2版 2015年12月第14次印刷",
       "language_code": "en",
       "category": "primary",
@@ -6722,6 +7014,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点三年级上.db",
       "title": "广州版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点三年级上）。，教育科学出版社，2012年8月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6745,6 +7038,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点三年级下.db",
       "title": "广州版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点三年级下）。，教育科学出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6768,6 +7062,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点五年级上.db",
       "title": "广州版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点五年级上）。，教育科学出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6791,6 +7086,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点五年级下.db",
       "title": "广州版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点五年级下）。，教育科学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6814,6 +7110,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点六年级上.db",
       "title": "广州版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点六年级上）。，教育科学出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6837,6 +7134,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点六年级下.db",
       "title": "广州版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点六年级下）。，教育科学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6860,6 +7158,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点四年级上.db",
       "title": "广州版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点四年级上）。，教育科学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6883,6 +7182,7 @@
     {
       "file": "langrage-learning-content-dictionary-广州版三年级起点四年级下.db",
       "title": "广州版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（广州版三年级起点四年级下）。，教育科学出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -6906,6 +7206,7 @@
     {
       "file": "langrage-learning-content-dictionary-念念不忘英语四级词汇.db",
       "title": "念念不忘英语四级词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（念念不忘英语四级词汇）。，世界图书出版广东有限公司，2016年5月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6929,6 +7230,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王六级单词白金版.db",
       "title": "思思大王六级单词白金版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王六级单词白金版）。，机械工业出版社，2014年5月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6952,6 +7254,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王四级单词一笑而过.db",
       "title": "思思大王四级单词一笑而过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王四级单词一笑而过）。，机械工业出版社，2013年6月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6975,6 +7278,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王四级单词白金版.db",
       "title": "思思大王四级单词白金版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王四级单词白金版）。，机械工业出版社，2014年9月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -6998,6 +7302,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王考研一笑而过第2版.db",
       "title": "思思大王考研一笑而过第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王考研一笑而过第2版）。，机械工业出版社，2018年2月第2版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -7021,6 +7326,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王高考单词一笑而过.db",
       "title": "思思大王高考单词一笑而过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王高考单词一笑而过）。，机械工业出版社，2014年11月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -7044,6 +7350,7 @@
     {
       "file": "langrage-learning-content-dictionary-思思大王高考单词白金版.db",
       "title": "思思大王高考单词白金版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（思思大王高考单词白金版）。，机械工业出版社，2014年5月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -7067,6 +7374,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋练有词六级词汇识记与应用.db",
       "title": "恋练有词六级词汇识记与应用",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋练有词六级词汇识记与应用）。，群言出版社，2018年4月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -7090,6 +7398,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋练有词六级词汇高分锦囊.db",
       "title": "恋练有词六级词汇高分锦囊",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋练有词六级词汇高分锦囊）。，群言出版社，2018年4月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -7113,6 +7422,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋练有词四级词汇识记与应用大全.db",
       "title": "恋练有词四级词汇识记与应用大全",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋练有词四级词汇识记与应用大全）。，群言出版社，2016年1月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -7136,6 +7446,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋练有词高考英语词汇上.db",
       "title": "恋练有词高考英语词汇上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋练有词高考英语词汇上）。，浙江教育出版社，2017年10月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -7159,6 +7470,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋练有词高考英语词汇下.db",
       "title": "恋练有词高考英语词汇下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋练有词高考英语词汇下）。，浙江教育出版社，2017年10月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -7182,6 +7494,7 @@
     {
       "file": "langrage-learning-content-dictionary-恋词考研英语7000词.db",
       "title": "恋词考研英语7000词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（恋词考研英语7000词）。，华东理工大学出版社有限公司，2019年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -7205,6 +7518,7 @@
     {
       "file": "langrage-learning-content-dictionary-成人本科英语词汇正序版.db",
       "title": "成人本科英语词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（成人本科英语词汇正序版）。，浙江教育出版社，2016年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -7228,6 +7542,7 @@
     {
       "file": "langrage-learning-content-dictionary-托业词汇红宝书.db",
       "title": "托业词汇红宝书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（托业词汇红宝书）。，群言出版社，2013年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -7251,6 +7566,7 @@
     {
       "file": "langrage-learning-content-dictionary-托福词组必备.db",
       "title": "托福词组必备",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（托福词组必备）。，浙江教育出版社，2012年2月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -7274,6 +7590,7 @@
     {
       "file": "langrage-learning-content-dictionary-抄你老师的英语单词笔记.db",
       "title": "抄你老师的英语单词笔记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（抄你老师的英语单词笔记）。，吉林出版集团有限责任公司，2012年2月第1版",
       "language_code": "en",
       "category": "other",
@@ -7297,6 +7614,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点三年级上.db",
       "title": "教科版EEC三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点三年级上）。，教育科学出版社，2012年8月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7320,6 +7638,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点三年级下.db",
       "title": "教科版EEC三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点三年级下）。，教育科学出版社，2012年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7343,6 +7662,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点五年级上.db",
       "title": "教科版EEC三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点五年级上）。，教育科学出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7366,6 +7686,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点五年级下.db",
       "title": "教科版EEC三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点五年级下）。，教育科学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7389,6 +7710,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点六年级上.db",
       "title": "教科版EEC三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点六年级上）。，教育科学出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7412,6 +7734,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点六年级下.db",
       "title": "教科版EEC三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点六年级下）。，教育科学出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7435,6 +7758,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点四年级上.db",
       "title": "教科版EEC三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点四年级上）。，教育科学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7458,6 +7782,7 @@
     {
       "file": "langrage-learning-content-dictionary-教科版EEC三年级起点四年级下.db",
       "title": "教科版EEC三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（教科版EEC三年级起点四年级下）。，教育科学出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -7481,6 +7806,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪大学英语1（第二版）.db",
       "title": "新世纪大学英语1（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪大学英语1（第二版））。，上海外语教育出版社，2014年3月第1版",
       "language_code": "en",
       "category": "other",
@@ -7504,6 +7830,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪大学英语2（第二版）.db",
       "title": "新世纪大学英语2（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪大学英语2（第二版））。，上海外语教育出版社，2014年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -7527,6 +7854,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪大学英语3（第二版）.db",
       "title": "新世纪大学英语3（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪大学英语3（第二版））。，上海外语教育出版社，2014年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -7550,6 +7878,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪大学英语4（第二版）.db",
       "title": "新世纪大学英语4（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪大学英语4（第二版））。，上海外语教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -7573,6 +7902,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程1.db",
       "title": "新世纪英语专业综合教程1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程1）。，上海外语教育出版社，2013年4月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -7596,6 +7926,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程2.db",
       "title": "新世纪英语专业综合教程2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程2）。，上海外语教育出版社，2013年4月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -7619,6 +7950,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程3.db",
       "title": "新世纪英语专业综合教程3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程3）。，上海外语教育出版社，2013年4月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -7642,6 +7974,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程4.db",
       "title": "新世纪英语专业综合教程4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程4）。，上海外语教育出版社，2013年4月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -7665,6 +7998,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程5.db",
       "title": "新世纪英语专业综合教程5",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程5）。，上海外语教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "english_major",
@@ -7688,6 +8022,7 @@
     {
       "file": "langrage-learning-content-dictionary-新世纪英语专业综合教程6.db",
       "title": "新世纪英语专业综合教程6",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新世纪英语专业综合教程6）。，上海外语教育出版社，2013年5月第2版",
       "language_code": "en",
       "category": "english_major",
@@ -7711,6 +8046,7 @@
     {
       "file": "langrage-learning-content-dictionary-新托福iBT词汇分类突破.db",
       "title": "新托福iBT词汇分类突破",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新托福iBT词汇分类突破）。，世界知识出版社，2010年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -7734,6 +8070,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语1.db",
       "title": "新标准大学英语1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语1）。，外语教学与研究出版社，2008年8月第1版",
       "language_code": "en",
       "category": "other",
@@ -7757,6 +8094,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语2.db",
       "title": "新标准大学英语2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语2）。，外语教学与研究出版社，2008年12月第1版",
       "language_code": "en",
       "category": "other",
@@ -7780,6 +8118,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语3.db",
       "title": "新标准大学英语3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语3）。，外语教学与研究出版社，2009年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -7803,6 +8142,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语4.db",
       "title": "新标准大学英语4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语4）。，外语教学与研究出版社，2009年9月第1版",
       "language_code": "en",
       "category": "other",
@@ -7826,6 +8166,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语第二版1.db",
       "title": "新标准大学英语第二版1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语第二版1）。，外语教学与研究出版社，2016年3月第2版",
       "language_code": "en",
       "category": "other",
@@ -7849,6 +8190,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语第二版2.db",
       "title": "新标准大学英语第二版2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语第二版2）。，外语教学与研究出版社，2016年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -7872,6 +8214,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语第二版3.db",
       "title": "新标准大学英语第二版3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语第二版3）。，外语教学与研究出版社，2016年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -7895,6 +8238,7 @@
     {
       "file": "langrage-learning-content-dictionary-新标准大学英语第二版4.db",
       "title": "新标准大学英语第二版4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新标准大学英语第二版4）。，外语教学与研究出版社，2016年5月第2版",
       "language_code": "en",
       "category": "other",
@@ -7918,6 +8262,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语第一册（新版）.db",
       "title": "新概念英语第一册（新版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语第一册（新版））。，外语教学与研究出版社；朗文出版亚洲有限公司，1997年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -7941,6 +8286,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语第三册（新版）.db",
       "title": "新概念英语第三册（新版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语第三册（新版））。，外语教学与研究出版社；朗文出版亚洲有限公司，1997年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -7964,6 +8310,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语第二册（新版）.db",
       "title": "新概念英语第二册（新版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语第二册（新版））。，外语教学与研究出版社；朗文出版亚洲有限公司，1997年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -7987,6 +8334,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语第四册（新版）.db",
       "title": "新概念英语第四册（新版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语第四册（新版））。，外语教学与研究出版社；朗文出版亚洲有限公司，1997年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -8010,6 +8358,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版1A.db",
       "title": "新概念英语青少版1A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版1A）。，外语教学与研究出版社，2008年5月第1版",
       "language_code": "en",
       "category": "primary",
@@ -8033,6 +8382,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版1B.db",
       "title": "新概念英语青少版1B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版1B）。，外语教学与研究出版社，2008年5月第1版",
       "language_code": "en",
       "category": "primary",
@@ -8056,6 +8406,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版2A.db",
       "title": "新概念英语青少版2A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版2A）。，外语教学与研究出版社，2008年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -8079,6 +8430,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版2B.db",
       "title": "新概念英语青少版2B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版2B）。，外语教学与研究出版社，2008年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -8102,6 +8454,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版3A.db",
       "title": "新概念英语青少版3A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版3A）。，外语教学与研究出版社，2008年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -8125,6 +8478,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版3B.db",
       "title": "新概念英语青少版3B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版3B）。，外语教学与研究出版社，2008年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -8148,6 +8502,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版4A.db",
       "title": "新概念英语青少版4A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版4A）。，外语教学与研究出版社，2010年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -8171,6 +8526,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版4B.db",
       "title": "新概念英语青少版4B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版4B）。，外语教学与研究出版社，2010年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -8194,6 +8550,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版5A.db",
       "title": "新概念英语青少版5A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版5A）。，外语教学与研究出版社，2010年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -8217,6 +8574,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版5B.db",
       "title": "新概念英语青少版5B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版5B）。，外语教学与研究出版社，2010年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -8240,6 +8598,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版入门级A.db",
       "title": "新概念英语青少版入门级A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版入门级A）。，外语教学与研究出版社，2010年9月第1版",
       "language_code": "en",
       "category": "other",
@@ -8263,6 +8622,7 @@
     {
       "file": "langrage-learning-content-dictionary-新概念英语青少版入门级B.db",
       "title": "新概念英语青少版入门级B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新概念英语青少版入门级B）。，外语教学与研究出版社，2010年12月第1版",
       "language_code": "en",
       "category": "other",
@@ -8286,6 +8646,7 @@
     {
       "file": "langrage-learning-content-dictionary-新编大学英语1（第二版 ）.db",
       "title": "新编大学英语1（第二版 ）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新编大学英语1（第二版 ））。，外语教学与研究出版社，2004年8月第2版 2014年4月第25次印刷",
       "language_code": "en",
       "category": "other",
@@ -8309,6 +8670,7 @@
     {
       "file": "langrage-learning-content-dictionary-新编大学英语2（第二版）.db",
       "title": "新编大学英语2（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新编大学英语2（第二版））。，外语教学与研究出版社，2005年1月第2版 2015年12月第28次印刷",
       "language_code": "en",
       "category": "other",
@@ -8332,6 +8694,7 @@
     {
       "file": "langrage-learning-content-dictionary-新编大学英语3（第二版）.db",
       "title": "新编大学英语3（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新编大学英语3（第二版））。，外语教学与研究出版社，2005年6月第1版 2016年7月第27次印刷",
       "language_code": "en",
       "category": "other",
@@ -8355,6 +8718,7 @@
     {
       "file": "langrage-learning-content-dictionary-新编大学英语4（第二版）.db",
       "title": "新编大学英语4（第二版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新编大学英语4（第二版））。，外语教学与研究出版社，2005年12月第1版 2014年4月第32次印刷",
       "language_code": "en",
       "category": "other",
@@ -8378,6 +8742,7 @@
     {
       "file": "langrage-learning-content-dictionary-新英语多功能词典.db",
       "title": "新英语多功能词典",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新英语多功能词典）。，辽宁大学出版社，2013年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -8401,6 +8766,7 @@
     {
       "file": "langrage-learning-content-dictionary-新视野大学英语读写教程1.db",
       "title": "新视野大学英语读写教程1",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新视野大学英语读写教程1）。，外语教学与研究出版社，2015年6月第3版",
       "language_code": "en",
       "category": "other",
@@ -8424,6 +8790,7 @@
     {
       "file": "langrage-learning-content-dictionary-新视野大学英语读写教程2.db",
       "title": "新视野大学英语读写教程2",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新视野大学英语读写教程2）。，外语教学与研究出版社，2015年6月第3版",
       "language_code": "en",
       "category": "other",
@@ -8447,6 +8814,7 @@
     {
       "file": "langrage-learning-content-dictionary-新视野大学英语读写教程3.db",
       "title": "新视野大学英语读写教程3",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新视野大学英语读写教程3）。，外语教学与研究出版社，2015年6月第3版",
       "language_code": "en",
       "category": "other",
@@ -8470,6 +8838,7 @@
     {
       "file": "langrage-learning-content-dictionary-新视野大学英语读写教程4.db",
       "title": "新视野大学英语读写教程4",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（新视野大学英语读写教程4）。，外语教学与研究出版社，2015年6月第3版",
       "language_code": "en",
       "category": "other",
@@ -8493,6 +8862,7 @@
     {
       "file": "langrage-learning-content-dictionary-无老师7天搞定托福单词.db",
       "title": "无老师7天搞定托福单词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（无老师7天搞定托福单词）。，中国人民大学出版社，2014年8月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -8516,6 +8886,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火全新专4词汇周计划.db",
       "title": "星火全新专4词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火全新专4词汇周计划）。，吉林出版集团有限责任公司，2010年3月第1版",
       "language_code": "en",
       "category": "other",
@@ -8539,6 +8910,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火全新专4词汇必背乱序.db",
       "title": "星火全新专4词汇必背乱序",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火全新专4词汇必背乱序）。，吉林出版集团有限责任公司，2011年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -8562,6 +8934,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火全新专8词汇周计划.db",
       "title": "星火全新专8词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火全新专8词汇周计划）。，吉林出版集团有限责任公司，2010年3月第1版",
       "language_code": "en",
       "category": "other",
@@ -8585,6 +8958,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火全新专8词汇必背.db",
       "title": "星火全新专8词汇必背",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火全新专8词汇必背）。，吉林出版集团有限责任公司，2010年3月第1版",
       "language_code": "en",
       "category": "other",
@@ -8608,6 +8982,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火全新英语六级词汇必背.db",
       "title": "星火全新英语六级词汇必背",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火全新英语六级词汇必背）。，吉林出版集团有限责任公司，2009年6月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8631,6 +9006,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火六级巧记速记乱序版.db",
       "title": "星火六级巧记速记乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火六级巧记速记乱序版）。，吉林出版集团有限公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8654,6 +9030,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火四级巧记速记乱序版.db",
       "title": "星火四级巧记速记乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火四级巧记速记乱序版）。，吉林出版集团有限公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8677,6 +9054,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火四级词汇周计划.db",
       "title": "星火四级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火四级词汇周计划）。，吉林出版集团有限责任公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8700,6 +9078,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火式专业8级词汇巧记速记.db",
       "title": "星火式专业8级词汇巧记速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火式专业8级词汇巧记速记）。，中国人民大学出版社，2015年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -8723,6 +9102,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火抗遗忘高考英语3500词.db",
       "title": "星火抗遗忘高考英语3500词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火抗遗忘高考英语3500词）。，吉林出版集团有限责任公司，2012年3月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -8746,6 +9126,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火新课标高考英语随身记.db",
       "title": "星火新课标高考英语随身记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火新课标高考英语随身记）。，安徽科学技术出版社，2009年6月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -8769,6 +9150,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火新题型六级词汇周计划.db",
       "title": "星火新题型六级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火新题型六级词汇周计划）。，吉林出版集团有限公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8792,6 +9174,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火最新高考词汇必背乱序版.db",
       "title": "星火最新高考词汇必背乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火最新高考词汇必背乱序版）。，吉林出版集团有限责任公司，2010年4月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -8815,6 +9198,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火考研英语大纲词汇表.db",
       "title": "星火考研英语大纲词汇表",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火考研英语大纲词汇表）。，上海交通大学出版社，2018年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -8838,6 +9222,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火考研词汇核心突破.db",
       "title": "星火考研词汇核心突破",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火考研词汇核心突破）。，吉林出版集团有限责任公司，2010年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -8861,6 +9246,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火考研（二）高频1283词.db",
       "title": "星火考研（二）高频1283词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火考研（二）高频1283词）。，上海交通大学出版社",
       "language_code": "en",
       "category": "graduate_exam",
@@ -8884,6 +9270,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火艾锋四级词汇周计划.db",
       "title": "星火艾锋四级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火艾锋四级词汇周计划）。，吉林出版集团股份有限公司，2009年7月第1版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8907,6 +9294,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火英语考研巧记速记.db",
       "title": "星火英语考研巧记速记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火英语考研巧记速记）。，上海交通大学出版社，2018年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -8930,6 +9318,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火词网六级新大纲.db",
       "title": "星火词网六级新大纲",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火词网六级新大纲）。，光明日报出版社",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -8953,6 +9342,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火译林版高中英语同步词汇.db",
       "title": "星火译林版高中英语同步词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火译林版高中英语同步词汇）。，吉林出版集团，2013年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -8976,6 +9366,7 @@
     {
       "file": "langrage-learning-content-dictionary-星火高考英语词汇周计划.db",
       "title": "星火高考英语词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（星火高考英语词汇周计划）。，安徽人民出版社，2010年7月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -8999,6 +9390,7 @@
     {
       "file": "langrage-learning-content-dictionary-朗文3000常用交流词汇.db",
       "title": "朗文3000常用交流词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（朗文3000常用交流词汇）。",
       "language_code": "en",
       "category": "other",
@@ -9022,6 +9414,7 @@
     {
       "file": "langrage-learning-content-dictionary-朗文国际英语教程(Side by Side)第1册.db",
       "title": "朗文国际英语教程(Side by Side)第1册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（朗文国际英语教程(Side by Side)第1册）。，上海外语教育出版社，2003年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -9045,6 +9438,7 @@
     {
       "file": "langrage-learning-content-dictionary-朗文国际英语教程(Side by Side)第2册.db",
       "title": "朗文国际英语教程(Side by Side)第2册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（朗文国际英语教程(Side by Side)第2册）。，上海外语教育出版社，2003年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -9068,6 +9462,7 @@
     {
       "file": "langrage-learning-content-dictionary-朗文国际英语教程(Side by Side)第3册.db",
       "title": "朗文国际英语教程(Side by Side)第3册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（朗文国际英语教程(Side by Side)第3册）。，上海外语教育出版社，2003年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -9091,6 +9486,7 @@
     {
       "file": "langrage-learning-content-dictionary-朗文国际英语教程(Side by Side)第4册.db",
       "title": "朗文国际英语教程(Side by Side)第4册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（朗文国际英语教程(Side by Side)第4册）。，上海外语教育出版社，2003年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -9114,6 +9510,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点三年级上.db",
       "title": "沪教版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点三年级上）。，上海教育出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9137,6 +9534,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点三年级下.db",
       "title": "沪教版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点三年级下）。，上海教育出版社，2013年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9160,6 +9558,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点五年级上.db",
       "title": "沪教版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点五年级上）。，上海教育出版社，2014年4月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9183,6 +9582,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点五年级下.db",
       "title": "沪教版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点五年级下）。，上海教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9206,6 +9606,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点六年级上.db",
       "title": "沪教版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点六年级上）。，上海教育出版社，2014年4月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9229,6 +9630,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点六年级下.db",
       "title": "沪教版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点六年级下）。，上海教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9252,6 +9654,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点四年级上.db",
       "title": "沪教版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点四年级上）。，上海教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9275,6 +9678,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版三年级起点四年级下.db",
       "title": "沪教版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版三年级起点四年级下）。，上海教育出版社，2014年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9298,6 +9702,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语七年级上册.db",
       "title": "沪教版牛津英语七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语七年级上册）。，上海教育出版社，2012年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9321,6 +9726,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语七年级下册.db",
       "title": "沪教版牛津英语七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语七年级下册）。，上海教育出版社，2013年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9344,6 +9750,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语九年级上册.db",
       "title": "沪教版牛津英语九年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语九年级上册）。，上海教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9367,6 +9774,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语九年级下册.db",
       "title": "沪教版牛津英语九年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语九年级下册）。，上海教育出版社，2015年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9390,6 +9798,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语八年级上册.db",
       "title": "沪教版牛津英语八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语八年级上册）。，上海教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9413,6 +9822,7 @@
     {
       "file": "langrage-learning-content-dictionary-沪教版牛津英语八年级下册.db",
       "title": "沪教版牛津英语八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（沪教版牛津英语八年级下册）。，上海教育出版社，2014年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -9436,6 +9846,7 @@
     {
       "file": "langrage-learning-content-dictionary-海文考研分级词汇记忆宝典.db",
       "title": "海文考研分级词汇记忆宝典",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（海文考研分级词汇记忆宝典）。，中国政法大学出版社，2017年9月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -9459,6 +9870,7 @@
     {
       "file": "langrage-learning-content-dictionary-淘金4级词汇周计划乱序版.db",
       "title": "淘金4级词汇周计划乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（淘金4级词汇周计划乱序版）。，世界图书出版广东有限公司，2014年5月第1版",
       "language_code": "en",
       "category": "other",
@@ -9482,6 +9894,7 @@
     {
       "file": "langrage-learning-content-dictionary-淘金4级词汇连环记乱序版.db",
       "title": "淘金4级词汇连环记乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（淘金4级词汇连环记乱序版）。，世图音像电子出版社，2014年1月第2版",
       "language_code": "en",
       "category": "other",
@@ -9505,6 +9918,7 @@
     {
       "file": "langrage-learning-content-dictionary-淘金6级词汇周计划乱序版.db",
       "title": "淘金6级词汇周计划乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（淘金6级词汇周计划乱序版）。，世界图书出版广东有限公司，2014年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -9528,6 +9942,7 @@
     {
       "file": "langrage-learning-content-dictionary-淘金式巧攻大学英语四级词汇.db",
       "title": "淘金式巧攻大学英语四级词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（淘金式巧攻大学英语四级词汇）。，中山大学出版社，2003年8月第2版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -9551,6 +9966,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点三年级上.db",
       "title": "湘少版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点三年级上）。，湖南少年儿童出版社，2003年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9574,6 +9990,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点三年级下.db",
       "title": "湘少版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点三年级下）。，湖南少年儿童出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9597,6 +10014,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点五年级上.db",
       "title": "湘少版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点五年级上）。，湖南少年儿童出版社，2003年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9620,6 +10038,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点五年级下.db",
       "title": "湘少版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点五年级下）。，湖南少年儿童出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9643,6 +10062,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点六年级上.db",
       "title": "湘少版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点六年级上）。，湖南少年儿童出版社，2003年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9666,6 +10086,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点六年级下.db",
       "title": "湘少版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点六年级下）。，湖南少年儿童出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9689,6 +10110,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点四年级上.db",
       "title": "湘少版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点四年级上）。，湖南少年儿童出版社，2003年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9712,6 +10134,7 @@
     {
       "file": "langrage-learning-content-dictionary-湘少版三年级起点四年级下.db",
       "title": "湘少版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（湘少版三年级起点四年级下）。，湖南少年儿童出版社，2003年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -9735,6 +10158,7 @@
     {
       "file": "langrage-learning-content-dictionary-热词红宝书 第1版.db",
       "title": "热词红宝书 第1版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（热词红宝书 第1版）。，民主与建设出版社，2016年4月第1版",
       "language_code": "en",
       "category": "other",
@@ -9758,6 +10182,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津上海版七年级上册.db",
       "title": "牛津上海版七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津上海版七年级上册）。，上海教育出版社，2008年7月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -9781,6 +10206,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津上海版七年级下册.db",
       "title": "牛津上海版七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津上海版七年级下册）。，上海教育出版社，2009年1月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -9804,6 +10230,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块一）.db",
       "title": "牛津高中英语（模块一）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块一））。，凤凰出版传媒集团、译林出版社，2010年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9827,6 +10254,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块七）.db",
       "title": "牛津高中英语（模块七）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块七））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9850,6 +10278,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块三）.db",
       "title": "牛津高中英语（模块三）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块三））。，凤凰出版传媒集团、译林出版社，2010年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9873,6 +10302,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块九）.db",
       "title": "牛津高中英语（模块九）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块九））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9896,6 +10326,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块二）.db",
       "title": "牛津高中英语（模块二）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块二））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9919,6 +10350,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块五）.db",
       "title": "牛津高中英语（模块五）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块五））。，凤凰出版传媒集团、译林出版社，2010年12月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9942,6 +10374,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块八）.db",
       "title": "牛津高中英语（模块八）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块八））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9965,6 +10398,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块六）.db",
       "title": "牛津高中英语（模块六）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块六））。，凤凰出版传媒集团、译林出版社，2010年12月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -9988,6 +10422,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块十一）.db",
       "title": "牛津高中英语（模块十一）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块十一））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -10011,6 +10446,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块十）.db",
       "title": "牛津高中英语（模块十）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块十））。，凤凰出版传媒集团、译林出版社，2011年7月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -10034,6 +10470,7 @@
     {
       "file": "langrage-learning-content-dictionary-牛津高中英语（模块四）.db",
       "title": "牛津高中英语（模块四）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（牛津高中英语（模块四））。，凤凰出版传媒集团、译林出版社，2010年12月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -10057,6 +10494,7 @@
     {
       "file": "langrage-learning-content-dictionary-王冬梅雅思词汇过目不忘.db",
       "title": "王冬梅雅思词汇过目不忘",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（王冬梅雅思词汇过目不忘）。",
       "language_code": "en",
       "category": "overseas_exam",
@@ -10080,6 +10518,7 @@
     {
       "file": "langrage-learning-content-dictionary-王陆807雅思词汇写作第2版.db",
       "title": "王陆807雅思词汇写作第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（王陆807雅思词汇写作第2版）。，机械工业出版社，2013年8月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -10103,6 +10542,7 @@
     {
       "file": "langrage-learning-content-dictionary-王陆807雅思词汇口语第2版.db",
       "title": "王陆807雅思词汇口语第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（王陆807雅思词汇口语第2版）。，机械工业出版社，2013年7月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -10126,6 +10566,7 @@
     {
       "file": "langrage-learning-content-dictionary-王陆807雅思词汇听力第2版.db",
       "title": "王陆807雅思词汇听力第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（王陆807雅思词汇听力第2版）。，机械工业出版社，2013年10月第二版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -10149,6 +10590,7 @@
     {
       "file": "langrage-learning-content-dictionary-王陆807雅思词汇阅读第2版.db",
       "title": "王陆807雅思词汇阅读第2版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（王陆807雅思词汇阅读第2版）。，机械工业出版社，2013年7月第2版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -10172,6 +10614,7 @@
     {
       "file": "langrage-learning-content-dictionary-研词考研英语词汇大全解.db",
       "title": "研词考研英语词汇大全解",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（研词考研英语词汇大全解）。，北京理工大学出版社，2018年1月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10195,6 +10638,7 @@
     {
       "file": "langrage-learning-content-dictionary-硕士研究生考试英语大纲(一).db",
       "title": "硕士研究生考试英语大纲(一)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（硕士研究生考试英语大纲(一)）。，高等教育出版社，2017年8月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10218,6 +10662,7 @@
     {
       "file": "langrage-learning-content-dictionary-硕士研究生考试英语大纲(二).db",
       "title": "硕士研究生考试英语大纲(二)",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（硕士研究生考试英语大纲(二)）。，高等教育出版社，2017年8月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10241,6 +10686,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点三年级上.db",
       "title": "科普版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点三年级上）。，科学普及出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10264,6 +10710,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点三年级下.db",
       "title": "科普版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点三年级下）。，科学普及出版社，2012年11月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10287,6 +10734,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点五年级上.db",
       "title": "科普版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点五年级上）。，科学普及出版社，2014年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10310,6 +10758,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点五年级下.db",
       "title": "科普版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点五年级下）。，科学普及出版社，2015年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10333,6 +10782,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点六年级上.db",
       "title": "科普版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点六年级上）。，科学普及出版社，2015年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10356,6 +10806,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点六年级下.db",
       "title": "科普版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点六年级下）。，科学普及出版社，2016年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10379,6 +10830,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点四年级上.db",
       "title": "科普版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点四年级上）。，科学普及出版社，2013年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10402,6 +10854,7 @@
     {
       "file": "langrage-learning-content-dictionary-科普版三年级起点四年级下.db",
       "title": "科普版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（科普版三年级起点四年级下）。，科学普及出版社，2014年1月第1版",
       "language_code": "en",
       "category": "primary",
@@ -10425,6 +10878,7 @@
     {
       "file": "langrage-learning-content-dictionary-突破英文基础词汇.db",
       "title": "突破英文基础词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（突破英文基础词汇）。，外语教学与研究出版社，2009年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -10448,6 +10902,7 @@
     {
       "file": "langrage-learning-content-dictionary-突破英文词汇10000.db",
       "title": "突破英文词汇10000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（突破英文词汇10000）。，外语教学与研究出版社，2009年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -10471,6 +10926,7 @@
     {
       "file": "langrage-learning-content-dictionary-突破英文词汇22000.db",
       "title": "突破英文词汇22000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（突破英文词汇22000）。，外语教学与研究出版社，2009年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -10494,6 +10950,7 @@
     {
       "file": "langrage-learning-content-dictionary-突破英文词汇5000.db",
       "title": "突破英文词汇5000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（突破英文词汇5000）。，外语教学与研究出版社，2009年6月第1版",
       "language_code": "en",
       "category": "other",
@@ -10517,6 +10974,7 @@
     {
       "file": "langrage-learning-content-dictionary-突破高考大纲词汇.db",
       "title": "突破高考大纲词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（突破高考大纲词汇）。，西安交通大学出版社，2014年8月第3版",
       "language_code": "en",
       "category": "high_school",
@@ -10540,6 +10998,7 @@
     {
       "file": "langrage-learning-content-dictionary-终极单词(1) - 变身口语达人3000词.db",
       "title": "终极单词(1) - 变身口语达人3000词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（终极单词(1) - 变身口语达人3000词）。，西安交通大学出版社，2017年3月第1版",
       "language_code": "en",
       "category": "other",
@@ -10563,6 +11022,7 @@
     {
       "file": "langrage-learning-content-dictionary-终极单词(2) - 成为英语学霸3000词.db",
       "title": "终极单词(2) - 成为英语学霸3000词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（终极单词(2) - 成为英语学霸3000词）。，西安交通大学出版社，2015年10月第1版第2次印刷",
       "language_code": "en",
       "category": "other",
@@ -10586,6 +11046,7 @@
     {
       "file": "langrage-learning-content-dictionary-终极单词(3) - 畅读英文报刊3000词.db",
       "title": "终极单词(3) - 畅读英文报刊3000词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（终极单词(3) - 畅读英文报刊3000词）。，西安交通大学出版社，2016年12月第1版第3次印刷",
       "language_code": "en",
       "category": "other",
@@ -10609,6 +11070,7 @@
     {
       "file": "langrage-learning-content-dictionary-终极单词(4) - 英语母语水平3000词.db",
       "title": "终极单词(4) - 英语母语水平3000词",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（终极单词(4) - 英语母语水平3000词）。，西安交通大学出版社，2017年5月第1版第3次印刷",
       "language_code": "en",
       "category": "other",
@@ -10632,6 +11094,7 @@
     {
       "file": "langrage-learning-content-dictionary-维克多新高中英语词汇.db",
       "title": "维克多新高中英语词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（维克多新高中英语词汇）。，辽海出版社，2014年8月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -10655,6 +11118,7 @@
     {
       "file": "langrage-learning-content-dictionary-美国当代语料库 10000.db",
       "title": "美国当代语料库 10000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（美国当代语料库 10000）。",
       "language_code": "en",
       "category": "other",
@@ -10678,6 +11142,7 @@
     {
       "file": "langrage-learning-content-dictionary-美国当代语料库 15000.db",
       "title": "美国当代语料库 15000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（美国当代语料库 15000）。",
       "language_code": "en",
       "category": "other",
@@ -10701,6 +11166,7 @@
     {
       "file": "langrage-learning-content-dictionary-美国当代语料库 20200.db",
       "title": "美国当代语料库 20200",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（美国当代语料库 20200）。",
       "language_code": "en",
       "category": "other",
@@ -10724,6 +11190,7 @@
     {
       "file": "langrage-learning-content-dictionary-美国当代语料库 5000.db",
       "title": "美国当代语料库 5000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（美国当代语料库 5000）。",
       "language_code": "en",
       "category": "other",
@@ -10747,6 +11214,7 @@
     {
       "file": "langrage-learning-content-dictionary-老蒋带你8天搞定英二必考词汇.db",
       "title": "老蒋带你8天搞定英二必考词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（老蒋带你8天搞定英二必考词汇）。，机械工业出版社，2018年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -10770,6 +11238,7 @@
     {
       "file": "langrage-learning-content-dictionary-考博英语词汇便携版.db",
       "title": "考博英语词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考博英语词汇便携版）。，浙江教育出版社，2015年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -10793,6 +11262,7 @@
     {
       "file": "langrage-learning-content-dictionary-考拉进阶4级词汇周计划.db",
       "title": "考拉进阶4级词汇周计划",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考拉进阶4级词汇周计划）。，齐鲁电子音像出版社，2013年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -10816,6 +11286,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研深度记忆宝典 1948.db",
       "title": "考研深度记忆宝典 1948",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研深度记忆宝典 1948）。",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10839,6 +11310,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研深度记忆宝典.db",
       "title": "考研深度记忆宝典",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研深度记忆宝典）。",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10862,6 +11334,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研英语大纲词汇5500.db",
       "title": "考研英语大纲词汇5500",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研英语大纲词汇5500）。，浙江教育出版社，2018年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10885,6 +11358,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研英语词汇强词有理.db",
       "title": "考研英语词汇强词有理",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研英语词汇强词有理）。，机械工业出版社，2017年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10908,6 +11382,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研英语词汇抢分速记蓝皮书.db",
       "title": "考研英语词汇抢分速记蓝皮书",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研英语词汇抢分速记蓝皮书）。，研究出版社，2017年6月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10931,6 +11406,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研英语（二）老蒋讲词汇.db",
       "title": "考研英语（二）老蒋讲词汇",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研英语（二）老蒋讲词汇）。，机械工业出版社，2015年4月第2版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10954,6 +11430,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研词汇乱序版.db",
       "title": "考研词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研词汇乱序版）。，群言出版社，2015年2月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -10977,6 +11454,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研词汇便携版.db",
       "title": "考研词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研词汇便携版）。，浙江教育出版社，2015年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -11000,6 +11478,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研词汇正序版.db",
       "title": "考研词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研词汇正序版）。，群言出版社，2013年4月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -11023,6 +11502,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研词汇笔记.db",
       "title": "考研词汇笔记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研词汇笔记）。",
       "language_code": "en",
       "category": "graduate_exam",
@@ -11046,6 +11526,7 @@
     {
       "file": "langrage-learning-content-dictionary-考研词汇闪过.db",
       "title": "考研词汇闪过",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（考研词汇闪过）。，世界图书出版公司，2018年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -11069,6 +11550,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语四、六级考试词汇必备.db",
       "title": "英语四、六级考试词汇必备",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语四、六级考试词汇必备）。，华东理工大学出版社，2014年7月第4版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -11092,6 +11574,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语应用能力考试AB级词汇必背.db",
       "title": "英语应用能力考试AB级词汇必背",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语应用能力考试AB级词汇必背）。，时代出版传媒股份有限公司 安徽人民出版社，2013年4月第1版 2017年4月第4次印刷",
       "language_code": "en",
       "category": "other",
@@ -11115,6 +11598,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语词汇的奥秘（六级版）.db",
       "title": "英语词汇的奥秘（六级版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语词汇的奥秘（六级版））。，中国国际广播出版社，2015年8月 北京第一版",
       "language_code": "en",
       "category": "cet4_cet6",
@@ -11138,6 +11622,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语词组全书（上）.db",
       "title": "英语词组全书（上）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语词组全书（上））。，群言出版社，2012年10月第1版",
       "language_code": "en",
       "category": "other",
@@ -11161,6 +11646,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语（一）自学教程.db",
       "title": "英语（一）自学教程",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语（一）自学教程）。，外语教学与研究出版社，2013年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -11184,6 +11670,7 @@
     {
       "file": "langrage-learning-content-dictionary-英语（二）自学教程.db",
       "title": "英语（二）自学教程",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（英语（二）自学教程）。，外语教学与研究出版社，2013年1月第1版",
       "language_code": "en",
       "category": "other",
@@ -11207,6 +11694,7 @@
     {
       "file": "langrage-learning-content-dictionary-词汇进阶 12000.db",
       "title": "词汇进阶 12000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（词汇进阶 12000）。，西安交通大学出版社，2014年3月第2版",
       "language_code": "en",
       "category": "other",
@@ -11230,6 +11718,7 @@
     {
       "file": "langrage-learning-content-dictionary-词汇进阶 23000.db",
       "title": "词汇进阶 23000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（词汇进阶 23000）。，西安交通大学出版社，2014年4月第2版",
       "language_code": "en",
       "category": "other",
@@ -11253,6 +11742,7 @@
     {
       "file": "langrage-learning-content-dictionary-词汇进阶 6000.db",
       "title": "词汇进阶 6000",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（词汇进阶 6000）。，西安交通大学出版社，2014年3月第2版",
       "language_code": "en",
       "category": "other",
@@ -11276,6 +11766,7 @@
     {
       "file": "langrage-learning-content-dictionary-词汇进阶 BASIC.db",
       "title": "词汇进阶 BASIC",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（词汇进阶 BASIC）。，西安交通大学出版社，2014年3月第2版",
       "language_code": "en",
       "category": "other",
@@ -11299,6 +11790,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点三年级上.db",
       "title": "译林版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点三年级上）。，译林出版社，2012年6月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11322,6 +11814,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点三年级下.db",
       "title": "译林版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点三年级下）。，译林出版社，2012年10月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11345,6 +11838,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点五年级上.db",
       "title": "译林版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点五年级上）。，译林出版社，2014年4月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11368,6 +11862,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点五年级下.db",
       "title": "译林版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点五年级下）。，译林出版社，2014年11月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11391,6 +11886,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点六年级上.db",
       "title": "译林版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点六年级上）。，译林出版社，2014年4月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11414,6 +11910,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点六年级下.db",
       "title": "译林版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点六年级下）。，译林出版社，2014年10月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11437,6 +11934,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点四年级上.db",
       "title": "译林版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点四年级上）。，译林出版社，2013年5月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11460,6 +11958,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版三年级起点四年级下.db",
       "title": "译林版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版三年级起点四年级下）。，译林出版社，2013年10月第2版",
       "language_code": "en",
       "category": "primary",
@@ -11483,6 +11982,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版小学英语一年级上.db",
       "title": "译林版小学英语一年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版小学英语一年级上）。，译林出版社，2015年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11506,6 +12006,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版小学英语一年级下.db",
       "title": "译林版小学英语一年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版小学英语一年级下）。，译林出版社，2015年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11529,6 +12030,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版小学英语二年级上.db",
       "title": "译林版小学英语二年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版小学英语二年级上）。，译林出版社，2016年6月第1版 2016年6月第1次印刷",
       "language_code": "en",
       "category": "primary",
@@ -11552,6 +12054,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版小学英语二年级下.db",
       "title": "译林版小学英语二年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版小学英语二年级下）。，译林出版社，2016年12月第1版 2017年11月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -11575,6 +12078,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津小学英语1A.db",
       "title": "译林版牛津小学英语1A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津小学英语1A）。，凤凰出版传媒集团 译林出版社，2006年8月第1版 2013年5月第9次印刷",
       "language_code": "en",
       "category": "primary",
@@ -11598,6 +12102,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津小学英语1B.db",
       "title": "译林版牛津小学英语1B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津小学英语1B）。，凤凰出版传媒集团 译林出版社，2006年12月第1版 2013年10月第8次印刷",
       "language_code": "en",
       "category": "primary",
@@ -11621,6 +12126,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津小学英语2A.db",
       "title": "译林版牛津小学英语2A",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津小学英语2A）。，译林出版社，2007年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11644,6 +12150,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津小学英语2B.db",
       "title": "译林版牛津小学英语2B",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津小学英语2B）。，译林出版社，2007年10月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11667,6 +12174,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语七年级上册.db",
       "title": "译林版牛津英语七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语七年级上册）。，译林出版社，2012年6月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11690,6 +12198,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语七年级下册.db",
       "title": "译林版牛津英语七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语七年级下册）。，译林出版社，2012年11月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11713,6 +12222,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语九年级上册.db",
       "title": "译林版牛津英语九年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语九年级上册）。，译林出版社，2014年6月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11736,6 +12246,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语九年级下册.db",
       "title": "译林版牛津英语九年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语九年级下册）。，译林出版社，2014年6月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11759,6 +12270,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语八年级上册.db",
       "title": "译林版牛津英语八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语八年级上册）。，译林出版社，2013年6月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11782,6 +12294,7 @@
     {
       "file": "langrage-learning-content-dictionary-译林版牛津英语八年级下册.db",
       "title": "译林版牛津英语八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（译林版牛津英语八年级下册）。，译林出版社，2013年11月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -11805,6 +12318,7 @@
     {
       "file": "langrage-learning-content-dictionary-郭崇兴考研精读版.db",
       "title": "郭崇兴考研精读版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（郭崇兴考研精读版）。，北京航空航天大学出版社，2014年5月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -11828,6 +12342,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点三年级上.db",
       "title": "闽教版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点三年级上）。，福建教育出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11851,6 +12366,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点三年级下.db",
       "title": "闽教版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点三年级下）。，福建教育出版社，2013年11月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11874,6 +12390,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点五年级上.db",
       "title": "闽教版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点五年级上）。，福建教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11897,6 +12414,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点五年级下.db",
       "title": "闽教版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点五年级下）。，福建教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11920,6 +12438,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点六年级上.db",
       "title": "闽教版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点六年级上）。，福建教育出版社，2014年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11943,6 +12462,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点六年级下.db",
       "title": "闽教版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点六年级下）。，福建教育出版社，2014年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11966,6 +12486,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点四年级上.db",
       "title": "闽教版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点四年级上）。，福建教育出版社，2013年6月第1版",
       "language_code": "en",
       "category": "primary",
@@ -11989,6 +12510,7 @@
     {
       "file": "langrage-learning-content-dictionary-闽教版三年级起点四年级下.db",
       "title": "闽教版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（闽教版三年级起点四年级下）。，福建教育出版社，2013年12月第1版",
       "language_code": "en",
       "category": "primary",
@@ -12012,6 +12534,7 @@
     {
       "file": "langrage-learning-content-dictionary-阅读真题精讲 · 28分达考研（一）.db",
       "title": "阅读真题精讲 · 28分达考研（一）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（阅读真题精讲 · 28分达考研（一））。，中国政法大学出版社，2018年3月第1版",
       "language_code": "en",
       "category": "graduate_exam",
@@ -12035,6 +12558,7 @@
     {
       "file": "langrage-learning-content-dictionary-陈正康七天突破必考词组第二版.db",
       "title": "陈正康七天突破必考词组第二版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陈正康七天突破必考词组第二版）。，北京理工大学出版社，2015年7月第2版",
       "language_code": "en",
       "category": "other",
@@ -12058,6 +12582,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点三年级上.db",
       "title": "陕西版三年级起点三年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点三年级上）。，陕西旅游出版社，2012年7月第1版 2013年7月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12081,6 +12606,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点三年级下.db",
       "title": "陕西版三年级起点三年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点三年级下）。，陕西旅游出版社，2012年12月第1版 2014年12月第3次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12104,6 +12630,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点五年级上.db",
       "title": "陕西版三年级起点五年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点五年级上）。，陕西旅游出版社，2014年7月第2版 2015年7月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12127,6 +12654,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点五年级下.db",
       "title": "陕西版三年级起点五年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点五年级下）。，陕西旅游出版社，2014年12月第1版 2015年12月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12150,6 +12678,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点六年级上.db",
       "title": "陕西版三年级起点六年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点六年级上）。，陕西旅游出版社，2014年7月第2版 2014年7月第1次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12173,6 +12702,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点六年级下.db",
       "title": "陕西版三年级起点六年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点六年级下）。，陕西旅游出版社，2014年12月第1版 2015年12月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12196,6 +12726,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点四年级上.db",
       "title": "陕西版三年级起点四年级上",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点四年级上）。，陕西旅游出版社，2013年7月第1版 2014年6月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12219,6 +12750,7 @@
     {
       "file": "langrage-learning-content-dictionary-陕西版三年级起点四年级下.db",
       "title": "陕西版三年级起点四年级下",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（陕西版三年级起点四年级下）。，陕西旅游出版社，2013年12月第1版 2014年12月第2次印刷",
       "language_code": "en",
       "category": "primary",
@@ -12242,6 +12774,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思分级词汇21天进阶.db",
       "title": "雅思分级词汇21天进阶",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思分级词汇21天进阶）。，浙江教育出版社，2015年4月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12265,6 +12798,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思真词汇（第5版）.db",
       "title": "雅思真词汇（第5版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思真词汇（第5版））。，世界知识出版社，2016年9月第5版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12288,6 +12822,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词汇便携版.db",
       "title": "雅思词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词汇便携版）。，浙江教育出版社，2011年6月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12311,6 +12846,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词汇加强版.db",
       "title": "雅思词汇加强版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词汇加强版）。，西安交通大学出版社，2012年11月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12334,6 +12870,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词汇念念不忘乱序版.db",
       "title": "雅思词汇念念不忘乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词汇念念不忘乱序版）。，世界图书出版公司，2017年10月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12357,6 +12894,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词汇胜经.db",
       "title": "雅思词汇胜经",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词汇胜经）。，群言出版社，2010年1月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12380,6 +12918,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词汇词以类记.db",
       "title": "雅思词汇词以类记",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词汇词以类记）。，浙江教育出版社，2014年9月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12403,6 +12942,7 @@
     {
       "file": "langrage-learning-content-dictionary-雅思词组必备.db",
       "title": "雅思词组必备",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（雅思词组必备）。，浙江教育出版社，2012年2月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12426,6 +12966,7 @@
     {
       "file": "langrage-learning-content-dictionary-顾家北手把手教你雅思词伙.db",
       "title": "顾家北手把手教你雅思词伙",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（顾家北手把手教你雅思词伙）。，中国人民大学出版社，2016年8月第1版",
       "language_code": "en",
       "category": "overseas_exam",
@@ -12449,6 +12990,7 @@
     {
       "file": "langrage-learning-content-dictionary-颠覆高考词汇快速记忆图谱.db",
       "title": "颠覆高考词汇快速记忆图谱",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（颠覆高考词汇快速记忆图谱）。，中国青年出版社，2010年9月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12472,6 +13014,7 @@
     {
       "file": "langrage-learning-content-dictionary-高中英语词汇乱序版.db",
       "title": "高中英语词汇乱序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高中英语词汇乱序版）。，西安交通大学出版社，2014年9月第2版",
       "language_code": "en",
       "category": "high_school",
@@ -12495,6 +13038,7 @@
     {
       "file": "langrage-learning-content-dictionary-高中英语词汇便携版.db",
       "title": "高中英语词汇便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高中英语词汇便携版）。，西安交通大学出版社，2014年6月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12518,6 +13062,7 @@
     {
       "file": "langrage-learning-content-dictionary-高中英语词汇正序版.db",
       "title": "高中英语词汇正序版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高中英语词汇正序版）。，浙江教育出版社，2015年1月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12541,6 +13086,7 @@
     {
       "file": "langrage-learning-content-dictionary-高级英语1（第三版重排版）.db",
       "title": "高级英语1（第三版重排版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高级英语1（第三版重排版））。，外语教学与研究出版社，2017年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -12564,6 +13110,7 @@
     {
       "file": "langrage-learning-content-dictionary-高级英语2（第三版重排版）.db",
       "title": "高级英语2（第三版重排版）",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高级英语2（第三版重排版））。，外语教学与研究出版社，2017年7月第1版",
       "language_code": "en",
       "category": "other",
@@ -12587,6 +13134,7 @@
     {
       "file": "langrage-learning-content-dictionary-高考历年真题核心高频688.db",
       "title": "高考历年真题核心高频688",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高考历年真题核心高频688）。，浙江教育出版社，2015年8月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12610,6 +13158,7 @@
     {
       "file": "langrage-learning-content-dictionary-高考英语分频速记宝典.db",
       "title": "高考英语分频速记宝典",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高考英语分频速记宝典）。，北京理工大学出版社，2015年11月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12633,6 +13182,7 @@
     {
       "file": "langrage-learning-content-dictionary-高考英语分频速记宝典便携版.db",
       "title": "高考英语分频速记宝典便携版",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高考英语分频速记宝典便携版）。，北京理工大学出版社，2015年11月第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12656,6 +13206,7 @@
     {
       "file": "langrage-learning-content-dictionary-高考英语词汇手册.db",
       "title": "高考英语词汇手册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（高考英语词汇手册）。，外文出版社，2014年第1版",
       "language_code": "en",
       "category": "high_school",
@@ -12679,6 +13230,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制七年级上册.db",
       "title": "鲁教版五四学制七年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制七年级上册）。，山东教育出版社，2013年7月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -12702,6 +13254,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制七年级下册.db",
       "title": "鲁教版五四学制七年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制七年级下册）。，山东教育出版社，2014年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -12725,6 +13278,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制九年级全册.db",
       "title": "鲁教版五四学制九年级全册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制九年级全册）。，山东教育出版社，2015年7月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -12748,6 +13302,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制八年级上册.db",
       "title": "鲁教版五四学制八年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制八年级上册）。，山东教育出版社，2015年7月第2版",
       "language_code": "en",
       "category": "middle_school",
@@ -12771,6 +13326,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制八年级下册.db",
       "title": "鲁教版五四学制八年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制八年级下册）。，山东教育出版社，2015年1月第1版",
       "language_code": "en",
       "category": "middle_school",
@@ -12794,6 +13350,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制六年级上册.db",
       "title": "鲁教版五四学制六年级上册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制六年级上册）。，山东教育出版社，2012年7月第1版",
       "language_code": "en",
       "category": "primary",
@@ -12817,6 +13374,7 @@
     {
       "file": "langrage-learning-content-dictionary-鲁教版五四学制六年级下册.db",
       "title": "鲁教版五四学制六年级下册",
+      "attribution": "DictionaryData",
       "description": "来源：DictionaryData（鲁教版五四学制六年级下册）。，山东教育出版社，2013年1月第1版",
       "language_code": "en",
       "category": "primary",

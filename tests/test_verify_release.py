@@ -32,6 +32,7 @@ LEARNING_PACK_COLUMNS = (
     "source_file_name",
     "source_sha256",
     "source_page_count",
+    "updated_at",
 )
 
 SOURCE_WORD_COLUMNS = (
@@ -184,6 +185,83 @@ class VerifyReleaseTests(unittest.TestCase):
         self.assertFalse(report.ok)
         self.assertTrue(any("unlisted" in error for error in report.errors))
 
+    def test_verify_release_rejects_catalog_title_mismatch(self) -> None:
+        path = self._create_valid_database(self.data_dir / "mismatched-title.db")
+        catalog_path = self._write_catalog(path, title="A Different Title")
+
+        report = verify_release(
+            self.data_dir,
+            catalog_path,
+            expected_count=1,
+        )
+
+        self.assertFalse(report.ok)
+        self.assertTrue(
+            any("title mismatch" in error for error in report.errors),
+            report.errors,
+        )
+
+    def test_verify_release_rejects_catalog_source_kind_mismatch(self) -> None:
+        path = self._create_valid_database(self.data_dir / "mismatched-source.db")
+        catalog_path = self._write_catalog(
+            path,
+            source_kind="not-dictionary-data",
+        )
+
+        report = verify_release(
+            self.data_dir,
+            catalog_path,
+            expected_count=1,
+        )
+
+        self.assertFalse(report.ok)
+        self.assertTrue(
+            any("source_kind" in error for error in report.errors),
+            report.errors,
+        )
+
+    def test_verify_release_rejects_non_dictionary_database(self) -> None:
+        path = self._create_valid_database(self.data_dir / "other-source.db")
+        self._execute_sql(
+            path,
+            "UPDATE learning_packs SET source_kind = 'other-source';",
+        )
+        catalog_path = self._write_catalog(path)
+
+        report = verify_release(
+            self.data_dir,
+            catalog_path,
+            expected_count=1,
+        )
+
+        self.assertFalse(report.ok)
+        self.assertTrue(
+            any("source_kind is not dictionary-data" in error for error in report.errors),
+            report.errors,
+        )
+
+    def test_verify_release_rejects_catalog_source_dataset_mismatch(self) -> None:
+        path = self._create_valid_database(self.data_dir / "mismatched-dataset.db")
+        catalog_path = self._write_catalog(path)
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["packs"][0]["source_dataset"] = "OtherData"
+        catalog_path.write_text(
+            json.dumps(catalog, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
+        report = verify_release(
+            self.data_dir,
+            catalog_path,
+            expected_count=1,
+        )
+
+        self.assertFalse(report.ok)
+        self.assertTrue(
+            any("source_dataset" in error for error in report.errors),
+            report.errors,
+        )
+
     def test_verify_release_skips_book_check_when_books_path_omitted(self) -> None:
         path = self._create_valid_database(self.data_dir / "first.db")
         catalog_path = self._write_catalog(path)
@@ -272,13 +350,17 @@ class VerifyReleaseTests(unittest.TestCase):
                 CREATE TABLE source_words (
                     {", ".join(SOURCE_WORD_COLUMNS)}
                 );
+                CREATE INDEX learning_packs_language
+                    ON learning_packs (language_code, updated_at);
+                CREATE INDEX source_words_pack_sort
+                    ON source_words (pack_id, sort_index);
                 PRAGMA user_version = 17;
                 """
             )
             connection.execute(
                 """
                 INSERT INTO learning_packs VALUES (
-                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                    1, 17, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                 )
                 """,
                 (
@@ -291,6 +373,7 @@ class VerifyReleaseTests(unittest.TestCase):
                     "word.csv",
                     "fixture-source-sha256",
                     12,
+                    1,
                 ),
             )
             connection.execute(
@@ -321,17 +404,21 @@ class VerifyReleaseTests(unittest.TestCase):
         rights_status: str = "cleared",
         sha256: str | None = None,
         source_license: str = "Apache-2.0",
+        title: str | None = None,
+        source_kind: str = "dictionary-data",
     ) -> Path:
         entries = []
         for path in database_paths:
             entries.append(
                 {
                     "file": path.name,
-                    "title": path.stem,
+                    "title": title or path.stem,
                     "rights_status": rights_status,
                     "evidence": EVIDENCE_ID,
                     "source_license": source_license,
                     "source_license_sha256": LICENSE_SHA256,
+                    "source_kind": source_kind,
+                    "source_dataset": "DictionaryData",
                     "sha256": sha256 or sha256_file(path),
                 }
             )
@@ -341,3 +428,11 @@ class VerifyReleaseTests(unittest.TestCase):
             encoding="utf-8",
         )
         return catalog_path
+
+    def _execute_sql(self, path: Path, sql: str) -> None:
+        connection = sqlite3.connect(path)
+        try:
+            connection.executescript(sql)
+            connection.commit()
+        finally:
+            connection.close()

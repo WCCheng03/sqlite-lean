@@ -10,7 +10,7 @@ from pathlib import Path
 if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts.lean_sqlite import sha256_file, verify_lean_database
+from scripts.lean_sqlite import LeanPackInfo, sha256_file, verify_lean_database
 
 
 EXPECTED_COUNT = 558
@@ -49,6 +49,13 @@ def verify_release(
             "catalog pack count mismatch: "
             f"expected {expected_count}, got {len(entries)}"
         )
+
+    verified_databases: dict[str, LeanPackInfo] = {}
+    for database_path in database_paths:
+        try:
+            verified_databases[database_path.name] = verify_lean_database(database_path)
+        except ValueError as error:
+            errors.append(f"invalid database {database_path.name}: {error}")
 
     seen_files: dict[str, None] = {}
     for entry in entries:
@@ -90,12 +97,29 @@ def verify_release(
                 f"unexpected source_license_sha256 for {file_name}: "
                 f"{entry.get('source_license_sha256')!r}"
             )
-
-    for database_path in database_paths:
-        try:
-            verify_lean_database(database_path)
-        except ValueError as error:
-            errors.append(f"invalid database {database_path.name}: {error}")
+        info = verified_databases.get(file_name)
+        if info is not None:
+            if entry.get("title") != info.title:
+                errors.append(
+                    f"title mismatch for {file_name}: "
+                    f"expected {info.title!r}, got {entry.get('title')!r}"
+                )
+            if entry.get("source_kind") != info.source_kind:
+                errors.append(
+                    f"source_kind mismatch for {file_name}: "
+                    f"expected {info.source_kind!r}, got "
+                    f"{entry.get('source_kind')!r}"
+                )
+            if info.source_kind != "dictionary-data":
+                errors.append(
+                    f"source_kind is not dictionary-data for {file_name}: "
+                    f"{info.source_kind!r}"
+                )
+            if entry.get("source_dataset") != "DictionaryData":
+                errors.append(
+                    f"unexpected source_dataset for {file_name}: "
+                    f"{entry.get('source_dataset')!r}"
+                )
 
     if books_path is not None:
         book_titles = _read_book_titles(books_path)
