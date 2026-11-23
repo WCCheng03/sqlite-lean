@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "evidence": "EVID-DICTIONARYDATA-APACHE2-C71D239D",
+  "source_dataset": "DictionaryData",
+  "source_license": "Apache-2.0",
+  "source_license_sha256": "C71D239DF91726FC519C6EB72D318EC65820627232B2F796219E87DCF35D0AB4",
+  "source_license_file": "LICENSE-DICTIONARYDATA",
+  "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+  "source_url": null,
+  "pack_count": 558,
+  "generated_at": "2026-11-23T07:35:11Z"
+}
