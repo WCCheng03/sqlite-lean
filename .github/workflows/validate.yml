@@ -1,0 +1,19 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Check catalog pack count
+        run: |
+          python -c "import json; packs = json.load(open('catalog.json', encoding='utf-8'))['packs']; print(len(packs)); assert len(packs) == 558"

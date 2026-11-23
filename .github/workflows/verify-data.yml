@@ -1,0 +1,23 @@
+name: verify-data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
+
+jobs:
+  verify-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify release
+        run: python scripts/verify_release.py --data data --catalog catalog.json
+      - name: Packaging dry run
+        run: |
+          python scripts/package_release.py --data data --catalog catalog.json --dist dist
+          rm -rf dist
