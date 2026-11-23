@@ -1,6 +1,6 @@
 # sqlite-lean
 
-sqlite-lean 是一套从 DictionaryData 数据集整理而来的轻量级 SQLite 学习资料合集，包含 558 个 `user_version = 17` 的 SQLite 数据库，用于导入 LangRage 移动应用离线学习。
+sqlite-lean 是一套从 DictionaryData 数据集整理而来的轻量级 SQLite 学习资料合集，包含 558 个 `user_version = 17` 的 SQLite 数据库，专门用于导入[“第一句”（First Sentence）](https://github.com/WCCheng03/first-sentence-mobile)移动应用，在设备本地进行离线学习。
 
 ## 下载
 
@@ -23,7 +23,7 @@ git lfs install
 
 ## 导入应用
 
-1. 打开 LangRage 应用的「学习数据」页面。
+1. 打开[“第一句”](https://github.com/WCCheng03/first-sentence-mobile)应用的「学习数据」页面。
 2. 点按「添加资源素材」，选择「导入学习资料」。
 3. 选择刚下载或解压出的 `.db` 文件。
 
@@ -33,6 +33,7 @@ git lfs install
 
 ## 相关文件
 
+- “第一句”应用：[WCCheng03/first-sentence-mobile](https://github.com/WCCheng03/first-sentence-mobile)
 - 数据库结构说明：[schema/lean-sqlite.md](schema/lean-sqlite.md)
 - 完整目录清单（558 个资料包）：[catalog.json](catalog.json)
 
