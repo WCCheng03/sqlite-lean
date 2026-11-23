@@ -86,6 +86,7 @@ class GenerateCatalogTests(unittest.TestCase):
         self._create_valid_database(
             data_dir / "null-metadata.db",
             source_sha256="",
+            description="来源：DictionaryData（null-metadata）。，，",
         )
 
         catalog, _ = build_catalog(data_dir, self.license_path)
@@ -150,7 +151,12 @@ class GenerateCatalogTests(unittest.TestCase):
         self.assertEqual(len(public_catalog["packs"]), 1)
         self.assertEqual(provenance["evidence"], "EVID-DICTIONARYDATA-APACHE2-C71D239D")
 
-    def _create_valid_database(self, path: Path, source_sha256: str = "fixture-source-sha256") -> None:
+    def _create_valid_database(
+        self,
+        path: Path,
+        source_sha256: str = "fixture-source-sha256",
+        description: str = "Fixture description",
+    ) -> None:
         connection = sqlite3.connect(path)
         try:
             connection.executescript(
@@ -172,7 +178,7 @@ class GenerateCatalogTests(unittest.TestCase):
                 """,
                 (
                     path.stem,
-                    "Fixture description",
+                    description,
                     "en",
                     "English",
                     "English",
