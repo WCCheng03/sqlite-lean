@@ -63,11 +63,11 @@ class GenerateCatalogTests(unittest.TestCase):
         self.assertIsInstance(catalog["generated_at"], str)
         self.assertTrue(catalog["generated_at"])
         self.assertEqual(len(catalog["packs"]), 2)
-        self.assertEqual([pack["file_name"] for pack in catalog["packs"]], ["first.db", "second.db"])
+        self.assertEqual([pack["file"] for pack in catalog["packs"]], ["first.db", "second.db"])
         self.assertEqual(provenance["evidence"], "EVID-DICTIONARYDATA-APACHE2-C71D239D")
 
         for pack in catalog["packs"]:
-            with self.subTest(file_name=pack["file_name"]):
+            with self.subTest(file=pack["file"]):
                 self.assertEqual(pack["rights_status"], "cleared")
                 self.assertEqual(pack["source_dataset"], "DictionaryData")
                 self.assertEqual(pack["source_license"], "Apache-2.0")

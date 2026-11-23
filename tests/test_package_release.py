@@ -40,7 +40,7 @@ class PackageReleaseTests(unittest.TestCase):
             with zipfile.ZipFile(archive_path) as archive:
                 self.assertEqual(
                     archive.namelist(),
-                    [entry["file_name"], f"{category}-manifest.json"],
+                    [entry["file"], f"{category}-manifest.json"],
                 )
                 manifest = json.loads(
                     archive.read(f"{category}-manifest.json").decode("utf-8")
@@ -92,7 +92,7 @@ class PackageReleaseTests(unittest.TestCase):
 
     def _catalog_entry(self, file_name: str, category: str) -> dict:
         return {
-            "file_name": file_name,
+            "file": file_name,
             "title": Path(file_name).stem,
             "category": category,
             "sha256": "0" * 64,

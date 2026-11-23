@@ -52,9 +52,9 @@ def verify_release(
 
     seen_files: dict[str, None] = {}
     for entry in entries:
-        file_name = entry.get("file_name")
+        file_name = entry.get("file")
         if file_name in seen_files:
-            errors.append(f"duplicate catalog file_name: {file_name}")
+            errors.append(f"duplicate catalog file: {file_name}")
             continue
         seen_files[file_name] = None
 

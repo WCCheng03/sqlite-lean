@@ -28,12 +28,12 @@ def build_archives(data_dir: Path, catalog_path: Path, dist_dir: Path) -> list[P
     archive_paths: list[Path] = []
     for category in sorted(packs_by_category):
         entries = sorted(
-            packs_by_category[category], key=lambda entry: entry["file_name"]
+            packs_by_category[category], key=lambda entry: entry["file"]
         )
         archive_path = dist_path / f"sqlite-lean-{release_version}-{category}.zip"
         with zipfile.ZipFile(archive_path, "w", zipfile.ZIP_DEFLATED) as archive:
             for entry in entries:
-                source_path = data_path / entry["file_name"]
+                source_path = data_path / entry["file"]
                 if not source_path.is_file():
                     raise FileNotFoundError(f"missing database file: {source_path}")
                 archive.write(source_path, arcname=source_path.name)

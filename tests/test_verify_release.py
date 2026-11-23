@@ -326,7 +326,7 @@ class VerifyReleaseTests(unittest.TestCase):
         for path in database_paths:
             entries.append(
                 {
-                    "file_name": path.name,
+                    "file": path.name,
                     "title": path.stem,
                     "rights_status": rights_status,
                     "evidence": EVIDENCE_ID,

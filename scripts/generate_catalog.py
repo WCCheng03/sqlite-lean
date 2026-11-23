@@ -112,7 +112,7 @@ def write_catalog(data_dir: Path, output_dir: Path, license_path: Path) -> None:
 def _catalog_pack(pack: LeanPackInfo) -> dict:
     publisher, publication = parse_description(pack.description)
     return {
-        "file_name": pack.file_name,
+        "file": pack.file_name,
         "title": pack.title,
         "description": pack.description,
         "language_code": pack.language_code,
