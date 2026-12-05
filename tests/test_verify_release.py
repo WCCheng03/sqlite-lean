@@ -387,7 +387,7 @@ class VerifyReleaseTests(unittest.TestCase):
                     "/fixture/",
                     "noun",
                     "fixture-sense",
-                    json.dumps({"noun": ["fixture definition"]}),
+                    json.dumps(["noun. fixture definition"]),
                     json.dumps([]),
                     json.dumps({}),
                     json.dumps([{"id": 1}, {"id": 2}, {"id": 3}]),

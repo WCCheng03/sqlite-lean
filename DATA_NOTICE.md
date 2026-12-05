@@ -23,6 +23,7 @@
 4. 字段选择（field selection）。
 5. 两表 SQLite 转换（two-table SQLite conversion）。
 6. VACUUM 空间整理。
+7. 将 `definitions_json` 中粘连的多个词性拆分为独立数组项。
 
 ## 版权与商标
 

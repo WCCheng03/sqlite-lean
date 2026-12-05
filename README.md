@@ -1,10 +1,10 @@
 # sqlite-lean
 
-sqlite-lean 是一套从 DictionaryData 数据集整理而来的轻量级 SQLite 学习资料合集，包含 558 个 `user_version = 17` 的 SQLite 数据库，专门用于导入[“第一句”（First Sentence）](https://github.com/WCCheng03/first-sentence-mobile)移动应用，在设备本地进行离线学习。
+sqlite-lean 是一套从 DictionaryData 数据集整理而来的轻量级 SQLite 学习资料合集，包含 558 个 `user_version = 17` 的 SQLite 数据库，专门用于导入[“第一句”（First Sentence）](https://github.com/WCCheng03/first-sentence-mobile)移动应用，在设备本地进行离线学习。每个 `definitions_json` 数组项只包含一个词性的释义。
 
 ## 下载
 
-- **Releases（推荐）**：到本仓库的 Releases 页面下载 `v1.0.0` 对应的分类 ZIP 包，每个 ZIP 内是若干 `.db` 数据库文件和一份清单。
+- **Releases（推荐）**：到本仓库的 Releases 页面下载 `v1.0.1` 对应的分类 ZIP 包，每个 ZIP 内是若干 `.db` 数据库文件和一份清单。
 - **仓库 `data/` 目录**：如果只需要少量文件，也可以直接在仓库的 `data/` 目录中选择下载单个 `.db` 文件。
 
 这些文件是 SQLite 数据库，不是 `.sql` 脚本，不需要执行 SQL 导入。
@@ -30,6 +30,15 @@ git lfs install
 ## 选择学习计划
 
 导入成功后，回到「学习数据」页面点按「设置学习计划」，即可为导入的资料创建并开始学习计划。
+
+## 数据维护
+
+`definitions_json` 必须是非空字符串数组，并且每个数组项最多只含一个词性。校验和打包会拒绝旧的混合格式。维护现有数据库时，先试运行，再写回：
+
+```bash
+python scripts/normalize_definitions.py --data data
+python scripts/normalize_definitions.py --data data --write
+```
 
 ## 相关文件
 

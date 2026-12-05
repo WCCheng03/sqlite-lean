@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sqlite3
 from contextlib import closing
 from dataclasses import dataclass
@@ -50,6 +51,10 @@ REQUIRED_COLUMNS: dict[str, set[str]] = {
     },
 }
 
+_PART_OF_SPEECH_MARKER = re.compile(
+    r"(?<![A-Za-z(])(?:(?i:modalv|adj|adv|prep|conj|pron|pro|num|art|int|vbl|vt|vi|n|v|rt)\.|a\.)"
+)
+
 
 @dataclass(frozen=True)
 class LeanPackInfo:
@@ -64,6 +69,37 @@ class LeanPackInfo:
     question_count: int
     size_bytes: int
     sha256: str
+
+
+def split_definition_text(source: str) -> list[str]:
+    """Splits concatenated dictionary definitions at part-of-speech markers."""
+    matches = list(_PART_OF_SPEECH_MARKER.finditer(source))
+    if len(matches) < 2:
+        return [source] if source else []
+
+    runs: list[list[re.Match[str]]] = [[matches[0]]]
+    for match in matches[1:]:
+        if match.start() == runs[-1][-1].end():
+            runs[-1].append(match)
+        else:
+            runs.append([match])
+
+    entries: list[str] = []
+    first_start = runs[0][0].start()
+    if first_start > 0:
+        prefix = source[:first_start].strip().rstrip(";").rstrip()
+        if prefix:
+            entries.append(prefix)
+
+    for index, run in enumerate(runs):
+        next_start = runs[index + 1][0].start() if index + 1 < len(runs) else len(source)
+        content = source[run[-1].end() : next_start].strip().rstrip(";").rstrip()
+        for marker in run:
+            entry = f"{marker.group(0)}{content}".strip()
+            if entry and entry not in entries:
+                entries.append(entry)
+
+    return entries or [source]
 
 
 def sha256_file(path: Path) -> str:
@@ -185,9 +221,34 @@ def verify_lean_database(path: Path) -> LeanPackInfo:
                 "SELECT COUNT(*) FROM source_words"
             ).fetchone()[0]
             question_count = 0
-            for word_id, questions_json in connection.execute(
-                "SELECT id, questions_json FROM source_words"
+            for word_id, definitions_json, questions_json in connection.execute(
+                "SELECT id, definitions_json, questions_json FROM source_words"
             ):
+                definitions_message = (
+                    f"invalid definitions_json for source_words.id={word_id}: "
+                    "expected a JSON array of non-empty strings with at most one "
+                    "part of speech per definition"
+                )
+                try:
+                    definitions = json.loads(definitions_json)
+                except (TypeError, json.JSONDecodeError):
+                    raise ValueError(definitions_message) from None
+                if (
+                    not isinstance(definitions, list)
+                    or not definitions
+                    or any(
+                        not isinstance(definition, str) or not definition.strip()
+                        for definition in definitions
+                    )
+                ):
+                    raise ValueError(definitions_message)
+                for definition in definitions:
+                    if len(split_definition_text(definition)) > 1:
+                        raise ValueError(
+                            f"invalid definitions_json for source_words.id={word_id}: "
+                            "each definition must contain at most one part of speech"
+                        )
+
                 message = (
                     f"invalid questions_json for source_words.id={word_id}: "
                     "expected a JSON array"

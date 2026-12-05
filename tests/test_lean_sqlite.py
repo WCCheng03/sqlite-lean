@@ -65,6 +65,40 @@ class LeanSQLiteTests(unittest.TestCase):
         self.assertEqual(info.size_bytes, path.stat().st_size)
         self.assertEqual(info.sha256, sha256_file(path))
 
+    def test_split_definition_text_separates_parts_of_speech(self) -> None:
+        if not hasattr(lean_sqlite, "split_definition_text"):
+            self.fail("split_definition_text is missing")
+
+        cases = {
+            "adj.高的,长的n.(动物的)崽,仔": [
+                "adj.高的,长的",
+                "n.(动物的)崽,仔",
+            ],
+            "prep.除...以外 conj.而是,但是adv.几乎,仅仅": [
+                "prep.除...以外",
+                "conj.而是,但是",
+                "adv.几乎,仅仅",
+            ],
+            "n.adj.下次的,其次的": [
+                "n.下次的,其次的",
+                "adj.下次的,其次的",
+            ],
+            "n.脚(pl.),(foot的复数),英尺,韵脚": [
+                "n.脚(pl.),(foot的复数),英尺,韵脚",
+            ],
+            "v.aux.应该,将要": [
+                "v.aux.应该,将要",
+            ],
+            "（暂无释义）": ["（暂无释义）"],
+        }
+
+        for source, expected in cases.items():
+            with self.subTest(source=source):
+                self.assertEqual(
+                    lean_sqlite.split_definition_text(source),
+                    expected,
+                )
+
     def test_verify_lean_database_rejects_wrong_user_version(self) -> None:
         path = self._create_valid_database()
         self._execute_sql(path, "PRAGMA user_version = 16;")
@@ -149,6 +183,21 @@ class LeanSQLiteTests(unittest.TestCase):
         ):
             verify_lean_database(path)
 
+    def test_verify_lean_database_rejects_concatenated_definition_pos(self) -> None:
+        path = self._create_valid_database()
+        self._execute_sql(
+            path,
+            "UPDATE source_words SET definitions_json = "
+            "'[\"adj. one n. two\"]';",
+        )
+
+        with self.assertRaisesRegex(
+            ValueError,
+            r"invalid definitions_json for source_words.id=10: "
+            r"each definition must contain at most one part of speech",
+        ):
+            verify_lean_database(path)
+
     def test_verify_lean_database_requires_exactly_one_pack_row(self) -> None:
         empty_path = self._create_valid_database("empty-pack.db")
         self._execute_sql(empty_path, "DELETE FROM learning_packs;")
@@ -214,7 +263,7 @@ class LeanSQLiteTests(unittest.TestCase):
                     "/fixture/",
                     "noun",
                     "fixture-sense",
-                    json.dumps({"noun": ["fixture definition"]}),
+                    json.dumps(["noun. fixture definition"]),
                     json.dumps([]),
                     json.dumps({}),
                     json.dumps([{"id": 1}, {"id": 2}, {"id": 3}]),

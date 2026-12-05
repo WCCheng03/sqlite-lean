@@ -1,3 +1,5 @@
+# Release Audit v1.0.0
+
 release_version: 1.0.0
 generated_at: 2026-11-23T08:02:59Z
 commit: 4714c72447a75e600b31c4ed0d948cd5337fd6c0

@@ -60,7 +60,7 @@ class GenerateCatalogTests(unittest.TestCase):
         catalog, provenance = build_catalog(data_dir, self.license_path)
 
         self.assertEqual(catalog["schema_version"], 1)
-        self.assertEqual(catalog["release_version"], "1.0.0")
+        self.assertEqual(catalog["release_version"], "1.0.1")
         self.assertIsInstance(catalog["generated_at"], str)
         self.assertTrue(catalog["generated_at"])
         self.assertEqual(len(catalog["packs"]), 2)
@@ -218,7 +218,7 @@ class GenerateCatalogTests(unittest.TestCase):
                     "/fixture/",
                     "noun",
                     "fixture-sense",
-                    json.dumps({"noun": ["fixture definition"]}),
+                    json.dumps(["noun. fixture definition"]),
                     json.dumps([]),
                     json.dumps({}),
                     json.dumps([{"id": 1}, {"id": 2}, {"id": 3}]),

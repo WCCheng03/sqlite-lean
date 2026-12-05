@@ -20,7 +20,14 @@
 | `learning_packs` | `id`, `version`, `title`, `description`, `language_code`, `language_name`, `language_native_name`, `source_kind`, `source_file_name`, `source_sha256`, `source_page_count` |
 | `source_words` | `pack_id`, `id`, `sort_index`, `headword`, `reading`, `part_of_speech`, `sense_key`, `definitions_json`, `examples_json`, `forms_json`, `questions_json` |
 
-`source_words` 中的 `definitions_json`、`examples_json`、`forms_json` 和 `questions_json` 都是 JSON 文本列；`questions_json` 必须能解析为 JSON 数组。
+`source_words` 中的 `definitions_json`、`examples_json`、`forms_json` 和 `questions_json` 都是 JSON 文本列。`definitions_json` 和 `questions_json` 必须能解析为 JSON 数组。
+
+`definitions_json` 还必须满足以下约束：
+
+- 数组至少包含一个元素。
+- 每个元素都是非空字符串。
+- 每个元素最多包含一个词性。例如 `["n.释义", "v.释义"]` 有效，`["n.释义v.释义"]` 无效。
+- `(pl.)` 等括号内缩写属于当前释义，不作为新的词性边界。
 
 ## 索引
 
@@ -35,7 +42,7 @@
 
 ## 文件大小限制
 
-每个 `.db` 文件必须小于 64 MiB。当前 `v1.0.0` 的 558 个数据库全部满足该限制。
+每个 `.db` 文件必须小于 64 MiB。当前 `v1.0.1` 的 558 个数据库全部满足该限制。
 
 ## 校验
 
@@ -46,3 +53,10 @@ python scripts/verify_release.py --data data --catalog catalog.json
 ```
 
 该命令会逐个检查 `integrity_check`、`user_version`、表和必需列、条目数量以及 SHA-256。
+
+修复旧数据库中的混合词性字符串：
+
+```bash
+python scripts/normalize_definitions.py --data data
+python scripts/normalize_definitions.py --data data --write
+```
