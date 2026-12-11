@@ -3,3 +3,7 @@ __pycache__/
 dist/
 .pytest_cache/
 catalog.dev.json
+.baidu-credentials
+.xfyun-credentials
+backups/
+data/translation_cache.json
